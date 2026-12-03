@@ -1,0 +1,1368 @@
+# Batch 1. Artists died before 1956; a museum's open-access flag is still required.
+# [artists]: name | death year | aliases (semicolon-separated)
+# [commons]: artist | work | year | holding museum | search phrase
+# Commons entries are discovery leads, never evidence of an image licence.
+# Dates/titles here describe the intended work; metadata must identify that work.
+[artists]
+Giotto|1337|Giotto di Bondone
+Duccio|1319|Duccio di Buoninsegna
+Simone Martini|1344|
+Fra Angelico|1455|Beato Angelico
+Jan van Eyck|1441|
+Rogier van der Weyden|1464|
+Piero della Francesca|1492|
+Andrea Mantegna|1506|
+Sandro Botticelli|1510|Botticelli
+Giovanni Bellini|1516|
+Hieronymus Bosch|1516|Bosch
+Leonardo da Vinci|1519|Leonardo
+Raphael|1520|Raffaello Sanzio
+Albrecht Durer|1528|Albrecht Dürer
+Lucas Cranach the Elder|1553|Lucas Cranach
+Hans Holbein the Younger|1543|Hans Holbein
+Michelangelo|1564|Michelangelo Buonarroti
+Titian|1576|Tiziano Vecellio
+Jacopo Tintoretto|1594|Tintoretto
+Paolo Veronese|1588|Veronese
+Pieter Bruegel the Elder|1569|Pieter Bruegel
+El Greco|1614|Domenikos Theotokopoulos
+Caravaggio|1610|Michelangelo Merisi da Caravaggio
+Artemisia Gentileschi|1654|
+Annibale Carracci|1609|
+Guido Reni|1642|
+Peter Paul Rubens|1640|Rubens
+Anthony van Dyck|1641|Anton van Dyck
+Diego Velazquez|1660|Diego Velázquez
+Francisco de Zurbaran|1664|Francisco de Zurbarán
+Bartolome Esteban Murillo|1682|Bartolomé Esteban Murillo
+Nicolas Poussin|1665|
+Claude Lorrain|1682|Claude Gellée;Claude
+Georges de La Tour|1652|
+Rembrandt van Rijn|1669|Rembrandt;Rembrandt Harmensz. van Rijn
+Johannes Vermeer|1675|Vermeer
+Frans Hals|1666|
+Judith Leyster|1660|
+Jan Steen|1679|Jan Havicksz. Steen
+Hendrick Avercamp|1634|
+Jacob van Ruisdael|1682|Jacob Isaacksz. van Ruisdael
+Pieter de Hooch|1684|
+Rachel Ruysch|1750|
+Jean-Antoine Watteau|1721|Antoine Watteau
+Jean-Baptiste-Simeon Chardin|1779|Jean-Baptiste-Siméon Chardin;Jean Siméon Chardin
+Francois Boucher|1770|François Boucher
+Jean-Honore Fragonard|1806|Jean-Honoré Fragonard
+Canaletto|1768|Giovanni Antonio Canal
+Giovanni Battista Tiepolo|1770|
+William Hogarth|1764|
+Thomas Gainsborough|1788|
+Joshua Reynolds|1792|Sir Joshua Reynolds
+Angelica Kauffmann|1807|
+Elisabeth Louise Vigee Le Brun|1842|Élisabeth Louise Vigée Le Brun;Elisabeth Louise Vigée Le Brun
+Francisco Goya|1828|Francisco de Goya
+Jacques-Louis David|1825|
+Jean-Auguste-Dominique Ingres|1867|Jean Auguste Dominique Ingres
+Caspar David Friedrich|1840|
+John Constable|1837|
+J. M. W. Turner|1851|Joseph Mallord William Turner
+Theodore Gericault|1824|Théodore Géricault
+Eugene Delacroix|1863|Eugène Delacroix
+Jean-Baptiste-Camille Corot|1875|Camille Corot;Jean Baptiste Camille Corot
+Jean-Francois Millet|1875|Jean-François Millet
+Gustave Courbet|1877|
+Edouard Manet|1883|Édouard Manet
+Claude Monet|1926|
+Pierre-Auguste Renoir|1919|Auguste Renoir
+Edgar Degas|1917|
+Camille Pissarro|1903|
+Alfred Sisley|1899|
+Berthe Morisot|1895|
+Mary Cassatt|1926|
+Paul Cezanne|1906|Paul Cézanne
+Paul Gauguin|1903|
+Vincent van Gogh|1890|Vincent Van Gogh
+Georges Seurat|1891|
+Paul Signac|1935|
+Henri de Toulouse-Lautrec|1901|
+Odilon Redon|1916|
+Henri Rousseau|1910|
+Gustav Klimt|1918|
+Egon Schiele|1918|
+Edvard Munch|1944|
+Vilhelm Hammershoi|1916|Vilhelm Hammershøi
+James McNeill Whistler|1903|James Abbott McNeill Whistler
+John Singer Sargent|1925|
+Winslow Homer|1910|
+Thomas Eakins|1916|
+Thomas Cole|1848|
+Frederic Edwin Church|1900|
+Albert Bierstadt|1902|
+George Inness|1894|
+Childe Hassam|1935|
+William Merritt Chase|1916|
+Henry Ossawa Tanner|1937|
+Katsushika Hokusai|1849|Hokusai
+Utagawa Hiroshige|1858|Hiroshige;Ando Hiroshige
+Wassily Kandinsky|1944|Vasily Kandinsky
+Paul Klee|1940|
+Piet Mondrian|1944|
+Franz Marc|1916|
+August Macke|1914|
+Amedeo Modigliani|1920|
+Henri Matisse|1954|
+Chaim Soutine|1943|Chaïm Soutine
+Kazimir Malevich|1935|
+Ilya Repin|1930|
+Valentin Serov|1911|
+Isaac Levitan|1900|
+Ivan Shishkin|1898|
+Ivan Aivazovsky|1900|
+Vasily Surikov|1916|
+Mikhail Vrubel|1910|
+# Batch 2 (2026-10-16): wider canon. Aliases include the NGA attribution spelling.
+Cimabue|1302|Cenni di Pepo
+Masaccio|1428|
+Fra Filippo Lippi|1469|Filippo Lippi
+Filippino Lippi|1504|
+Antonello da Messina|1479|Antonello
+Carlo Crivelli|1495|
+Pietro Perugino|1523|Perugino
+Luca Signorelli|1523|
+Giorgione|1510|Giorgio da Castelfranco
+Lorenzo Lotto|1557|
+Correggio|1534|Antonio da Correggio;Antonio Allegri da Correggio
+Parmigianino|1540|Francesco Mazzola
+Agnolo Bronzino|1572|Bronzino
+Pontormo|1557|Jacopo da Pontormo;Jacopo Pontormo
+Giuseppe Arcimboldo|1593|Arcimboldo
+Hugo van der Goes|1482|
+Hans Memling|1494|
+Gerard David|1523|
+Petrus Christus|1476|
+Dirck Bouts|1475|Dieric Bouts;Dirk Bouts
+Quentin Massys|1530|Quentin Matsys;Quinten Massijs
+Joachim Patinir|1524|Patinir
+Matthias Grunewald|1528|Matthias Grünewald;Grunewald
+Hans Baldung Grien|1545|Hans Baldung;Baldung
+Albrecht Altdorfer|1538|
+Lucas van Leyden|1533|
+Jan Gossaert|1532|Jan Mabuse;Gossaert
+Sofonisba Anguissola|1625|
+Lavinia Fontana|1614|
+Orazio Gentileschi|1639|
+Jusepe de Ribera|1652|Jose de Ribera;José de Ribera
+Guercino|1666|Giovanni Francesco Barbieri, called Guercino;Giovanni Francesco Barbieri
+Domenichino|1641|Domenico Zampieri
+Salvator Rosa|1673|
+Jacob Jordaens|1678|
+Jan Brueghel the Elder|1625|Jan Brueghel;Jan Brueghel de Oude
+David Teniers the Younger|1690|David Teniers
+Gerard ter Borch|1681|Gerard ter Borch the Younger;Gerard Terborch
+Gabriel Metsu|1667|
+Nicolaes Maes|1693|
+Aelbert Cuyp|1691|Albert Cuyp
+Meindert Hobbema|1709|
+Jan van Goyen|1656|
+Salomon van Ruysdael|1670|
+Willem Kalf|1693|
+Pieter Claesz|1660|Pieter Claesz.
+Willem Claesz Heda|1680|Willem Claesz. Heda;Willem Heda
+Jan Davidsz de Heem|1684|Jan Davidsz. de Heem;Jan Davidszoon de Heem
+Ambrosius Bosschaert|1621|Ambrosius Bosschaert the Elder
+Clara Peeters|1657|
+Carel Fabritius|1654|
+Adriaen van Ostade|1685|
+Paulus Potter|1654|
+Jan van Huysum|1749|
+Gerrit Dou|1675|Gerard Dou
+Jan Lievens|1674|
+Ferdinand Bol|1680|
+Pieter Jansz Saenredam|1665|Pieter Saenredam;Pieter Jansz. Saenredam
+Emanuel de Witte|1692|
+Willem van de Velde the Younger|1707|
+Jan Asselijn|1652|
+Adriaen Coorte|1707|
+Melchior d'Hondecoeter|1695|Melchior de Hondecoeter
+Bartholomeus van der Helst|1670|
+Rosalba Carriera|1757|
+Francesco Guardi|1793|
+Bernardo Bellotto|1780|
+Pompeo Batoni|1787|Pompeo Girolamo Batoni
+Jean-Baptiste Greuze|1805|
+Hubert Robert|1808|
+George Stubbs|1806|
+Henry Fuseli|1825|Johann Heinrich Fussli;Johann Heinrich Füssli
+William Blake|1827|
+Thomas Lawrence|1830|Sir Thomas Lawrence
+Henry Raeburn|1823|Sir Henry Raeburn
+George Romney|1802|
+John Singleton Copley|1815|
+Gilbert Stuart|1828|
+Benjamin West|1820|
+Charles Willson Peale|1827|
+Raphaelle Peale|1825|
+Rembrandt Peale|1860|
+Paul Delaroche|1856|
+Antoine-Jean Gros|1835|
+Anne-Louis Girodet|1824|Anne-Louis Girodet de Roussy-Trioson;Girodet
+Pierre-Paul Prud'hon|1823|Pierre Paul Prud'hon
+Theodore Rousseau|1867|Théodore Rousseau
+Charles-Francois Daubigny|1878|Charles-François Daubigny
+Rosa Bonheur|1899|
+Honore Daumier|1879|Honoré Daumier
+Jean-Leon Gerome|1904|Jean-Léon Gérôme
+William-Adolphe Bouguereau|1905|William Bouguereau
+Alexandre Cabanel|1889|
+Gustave Moreau|1898|
+Pierre Puvis de Chavannes|1898|Puvis de Chavannes
+Frederic Bazille|1870|Frédéric Bazille
+Gustave Caillebotte|1894|
+Eva Gonzales|1883|Eva Gonzalès
+Henri Fantin-Latour|1904|
+Dante Gabriel Rossetti|1882|
+John Everett Millais|1896|Sir John Everett Millais
+William Holman Hunt|1910|
+Edward Burne-Jones|1898|Sir Edward Burne-Jones;Edward Coley Burne-Jones
+John William Waterhouse|1917|
+Frederic Leighton|1896|Frederic, Lord Leighton;Lord Leighton
+Lawrence Alma-Tadema|1912|Sir Lawrence Alma-Tadema
+Arnold Bocklin|1901|Arnold Böcklin
+Adolph Menzel|1905|Adolph von Menzel
+Max Liebermann|1935|
+Lovis Corinth|1925|
+Max Slevogt|1932|
+Franz von Stuck|1928|Franz Stuck
+Carl Spitzweg|1885|
+Wilhelm Leibl|1900|
+Anselm Feuerbach|1880|
+Philipp Otto Runge|1810|
+Ferdinand Hodler|1918|
+Giovanni Segantini|1899|
+Albert Anker|1910|
+Felix Vallotton|1925|Félix Vallotton
+Fernand Khnopff|1921|
+James Ensor|1949|
+Leon Spilliaert|1946|Léon Spilliaert
+Anders Zorn|1920|
+Carl Larsson|1919|
+Peder Severin Kroyer|1909|P. S. Krøyer;Peder Severin Krøyer;P.S. Kroyer
+Anna Ancher|1935|
+Christen Kobke|1848|Christen Købke
+Christoffer Wilhelm Eckersberg|1853|C. W. Eckersberg
+Hilma af Klint|1944|
+Akseli Gallen-Kallela|1931|
+Albert Edelfelt|1905|
+Hugo Simberg|1917|
+Helene Schjerfbeck|1946|
+Joaquin Sorolla|1923|Joaquin Sorolla y Bastida;Joaquín Sorolla
+Ramon Casas|1932|Ramon Casas i Carbo
+Giovanni Boldini|1931|
+Francesco Hayez|1882|
+Giovanni Fattori|1908|
+Giuseppe De Nittis|1884|
+Alphonse Mucha|1939|Alfons Mucha
+Mihaly Munkacsy|1900|Mihály Munkácsy
+Jan Matejko|1893|
+Jacek Malczewski|1929|
+Johan Christian Dahl|1857|J. C. Dahl;J.C. Dahl
+Harald Sohlberg|1935|
+Nikolai Astrup|1928|
+Ferdinand Georg Waldmuller|1865|Ferdinand Georg Waldmüller
+Hans Makart|1884|
+Richard Gerstl|1908|
+Koloman Moser|1918|
+Paula Modersohn-Becker|1907|
+Alexej von Jawlensky|1941|Alexej Jawlensky;Alexei Jawlensky
+Marianne von Werefkin|1938|Marianne Werefkin
+Ernst Ludwig Kirchner|1938|
+Robert Delaunay|1941|
+Juan Gris|1927|
+Umberto Boccioni|1916|
+Pierre Bonnard|1947|
+Edouard Vuillard|1940|Édouard Vuillard
+Maurice Denis|1943|
+Henri-Edmond Cross|1910|Henri Edmond Cross
+Theo van Rysselberghe|1926|Théo van Rysselberghe
+Maximilien Luce|1941|
+Suzanne Valadon|1938|
+Albert Marquet|1947|
+Raoul Dufy|1953|
+Maurice Utrillo|1955|
+Fernand Leger|1955|Fernand Léger
+Francis Picabia|1953|
+Gwen John|1939|
+George Bellows|1925|
+Robert Henri|1929|
+John Sloan|1951|
+William Glackens|1938|William James Glackens
+Maurice Prendergast|1924|
+Marsden Hartley|1943|
+Arthur Dove|1946|
+Charles Demuth|1935|
+Frederic Remington|1909|
+Martin Johnson Heade|1904|
+Fitz Henry Lane|1865|Fitz Hugh Lane
+Sanford Robinson Gifford|1880|
+Jasper Francis Cropsey|1900|
+John Frederick Kensett|1872|
+Asher Brown Durand|1886|Asher B. Durand
+George Caleb Bingham|1879|
+Eastman Johnson|1906|
+Cecilia Beaux|1942|
+James Tissot|1902|James Jacques Joseph Tissot
+Jean Beraud|1935|Jean Béraud
+Grant Wood|1942|
+Arkhip Kuindzhi|1910|Arkhip Kuinji
+Viktor Vasnetsov|1926|Victor Vasnetsov
+Vasily Vereshchagin|1904|Vasily Vereschagin
+Konstantin Korovin|1939|
+Boris Kustodiev|1927|
+Nicholas Roerich|1947|Nikolai Roerich
+Karl Bryullov|1852|Karl Briullov
+Vasily Perov|1882|
+Ivan Kramskoi|1887|
+Alexei Savrasov|1897|Aleksey Savrasov
+Vasily Polenov|1927|
+Mikhail Nesterov|1942|
+Kuzma Petrov-Vodkin|1939|
+Lyubov Popova|1924|Liubov Popova
+Kitagawa Utamaro|1806|Utamaro
+Kawanabe Kyosai|1889|Kawanabe Kyōsai
+Ogata Korin|1716|Ogata Kōrin
+Ito Jakuchu|1800|Itō Jakuchū
+George Hendrik Breitner|1923|
+[commons]
+Leonardo da Vinci|Mona Lisa|c. 1503-1519|Louvre|"Mona Lisa" "Leonardo"
+Leonardo da Vinci|Lady with an Ermine|c. 1489-1491|Czartoryski Museum|"Lady with an Ermine" "Leonardo"
+Leonardo da Vinci|La Belle Ferronniere|c. 1490-1496|Louvre|"Belle Ferronniere" "Leonardo"
+Leonardo da Vinci|Saint John the Baptist|c. 1513-1516|Louvre|"John the Baptist" "Leonardo" painting
+Leonardo da Vinci|The Virgin of the Rocks|c. 1483-1486|Louvre|"Virgin of the Rocks" Louvre
+Leonardo da Vinci|The Virgin of the Rocks|c. 1491-1508|National Gallery, London|"Virgin of the Rocks" "National Gallery"
+Leonardo da Vinci|The Virgin and Child with Saint Anne|c. 1503-1519|Louvre|"Virgin" "Anne" "Leonardo" C2RMF
+Leonardo da Vinci|Benois Madonna|c. 1478-1480|Hermitage|"Benois Madonna"
+Leonardo da Vinci|Madonna Litta|c. 1490|Hermitage|"Madonna Litta"
+Leonardo da Vinci|Portrait of a Musician|c. 1483-1487|Pinacoteca Ambrosiana|"Portrait of a Musician" "Leonardo"
+Leonardo da Vinci|Annunciation|c. 1472-1475|Uffizi|"Annunciation" "Leonardo" "Uffizi"
+Leonardo da Vinci|Adoration of the Magi|1481|Uffizi|"Adoration of the Magi" "Leonardo"
+Vincent van Gogh|The Starry Night|1889|Museum of Modern Art|"Van Gogh" "Starry Night" "Google Art Project"
+Vincent van Gogh|Starry Night Over the Rhone|1888|Musee d'Orsay|"Starry Night Over the Rhone"
+Vincent van Gogh|Irises|1889|J. Paul Getty Museum|"Van Gogh" "Irises" "Getty"
+Vincent van Gogh|Sunflowers|1888|National Gallery, London|"Van Gogh" "Sunflowers" "National Gallery"
+Vincent van Gogh|Sunflowers|1888|Neue Pinakothek|"Van Gogh" "Sunflowers" "Neue Pinakothek"
+Vincent van Gogh|Cafe Terrace at Night|1888|Kroller-Muller Museum|"Cafe Terrace" "Van Gogh"
+Vincent van Gogh|The Night Cafe|1888|Yale University Art Gallery|"Van Gogh" "Night Cafe"
+Vincent van Gogh|The Potato Eaters|1885|Van Gogh Museum|"Van Gogh" "Potato Eaters"
+Vincent van Gogh|The Bedroom|1888|Van Gogh Museum|"Van Gogh" "Bedroom" Amsterdam
+Vincent van Gogh|Self-Portrait|1889|Musee d'Orsay|"Van Gogh" "Self-portrait" "Orsay"
+Vincent van Gogh|The Church at Auvers|1890|Musee d'Orsay|"Church at Auvers"
+Vincent van Gogh|Portrait of Dr. Gachet|1890|Musee d'Orsay|"Gachet" "Orsay"
+Vincent van Gogh|Almond Blossom|1890|Van Gogh Museum|"Van Gogh" "Almond blossom"
+Vincent van Gogh|Wheatfield with Crows|1890|Van Gogh Museum|"Van Gogh" "Wheatfield with Crows"
+Vincent van Gogh|A Wheatfield, with Cypresses|1889|National Gallery, London|"Van Gogh" "Cypresses" "National Gallery"
+Vincent van Gogh|The Yellow House|1888|Van Gogh Museum|"Van Gogh" "Yellow House"
+Vincent van Gogh|Vase with Irises|1890|Van Gogh Museum|"Van Gogh" "Irises" "Van Gogh Museum"
+Vincent van Gogh|The Red Vineyard|1888|Pushkin Museum|"Van Gogh" "Red Vineyard"
+Sandro Botticelli|The Birth of Venus|c. 1484-1486|Uffizi|"Botticelli" "Birth of Venus"
+Sandro Botticelli|Primavera|c. 1480|Uffizi|"Botticelli" "Primavera"
+Sandro Botticelli|Madonna of the Magnificat|1481|Uffizi|"Botticelli" "Magnificat"
+Raphael|Madonna of the Goldfinch|1506|Uffizi|"Raphael" "Goldfinch"
+Raphael|Portrait of Baldassare Castiglione|c. 1514-1515|Louvre|"Raphael" "Castiglione"
+Raphael|Sistine Madonna|1512|Gemaldegalerie Alte Meister|"Raphael" "Sistine Madonna"
+Titian|Venus of Urbino|1538|Uffizi|"Titian" "Venus of Urbino"
+Titian|Bacchus and Ariadne|1520-1523|National Gallery, London|"Titian" "Bacchus and Ariadne"
+Caravaggio|Bacchus|c. 1598|Uffizi|"Caravaggio" "Bacchus" Uffizi
+Caravaggio|Medusa|1597|Uffizi|"Caravaggio" "Medusa"
+Caravaggio|The Supper at Emmaus|1601|National Gallery, London|"Caravaggio" "Supper at Emmaus" London
+Artemisia Gentileschi|Judith Slaying Holofernes|c. 1620|Uffizi|"Gentileschi" "Judith" "Uffizi"
+Jan van Eyck|The Arnolfini Portrait|1434|National Gallery, London|"Arnolfini Portrait"
+Rogier van der Weyden|The Descent from the Cross|c. 1435|Prado|"Weyden" "Descent" "Prado"
+Hieronymus Bosch|The Garden of Earthly Delights|c. 1490-1510|Prado|"Bosch" "Garden of Earthly Delights"
+Albrecht Durer|Self-Portrait|1500|Alte Pinakothek|"Durer" "Self-portrait" "1500"
+Hans Holbein the Younger|The Ambassadors|1533|National Gallery, London|"Holbein" "Ambassadors"
+Pieter Bruegel the Elder|The Hunters in the Snow|1565|Kunsthistorisches Museum|"Bruegel" "Hunters in the Snow"
+Pieter Bruegel the Elder|The Tower of Babel|1563|Kunsthistorisches Museum|"Bruegel" "Tower of Babel" Vienna
+Pieter Bruegel the Elder|The Peasant Wedding|c. 1567|Kunsthistorisches Museum|"Bruegel" "Peasant Wedding"
+Diego Velazquez|Las Meninas|1656|Prado|"Velazquez" "Las Meninas"
+Diego Velazquez|The Rokeby Venus|c. 1647-1651|National Gallery, London|"Velazquez" "Rokeby Venus"
+Diego Velazquez|The Surrender of Breda|1634-1635|Prado|"Velazquez" "Surrender of Breda"
+Francisco Goya|The Third of May 1808|1814|Prado|"Goya" "Third of May"
+Francisco Goya|Saturn Devouring His Son|c. 1819-1823|Prado|"Goya" "Saturn"
+Francisco Goya|The Clothed Maja|c. 1800-1807|Prado|"Goya" "Clothed Maja"
+El Greco|The Nobleman with His Hand on His Chest|c. 1580|Prado|"Greco" "Hand on His Chest"
+Johannes Vermeer|Girl with a Pearl Earring|c. 1665|Mauritshuis|"Vermeer" "Girl with a Pearl Earring" "Google Art Project"
+Johannes Vermeer|View of Delft|c. 1660-1661|Mauritshuis|"Vermeer" "View of Delft"
+Johannes Vermeer|The Art of Painting|c. 1666-1668|Kunsthistorisches Museum|"Vermeer" "Art of Painting"
+Johannes Vermeer|The Astronomer|1668|Louvre|"Vermeer" "Astronomer"
+Rembrandt van Rijn|The Anatomy Lesson of Dr. Nicolaes Tulp|1632|Mauritshuis|"Rembrandt" "Anatomy Lesson" "Tulp"
+Rembrandt van Rijn|The Return of the Prodigal Son|c. 1668|Hermitage|"Rembrandt" "Return of the Prodigal Son"
+Rembrandt van Rijn|Danae|1636|Hermitage|"Rembrandt" "Danae"
+Peter Paul Rubens|The Three Graces|c. 1630-1635|Prado|"Rubens" "Three Graces"
+Georges de La Tour|The Magdalen with the Smoking Flame|c. 1640|Los Angeles County Museum of Art|"Tour" "Magdalen" "Smoking Flame"
+Jean-Honore Fragonard|The Swing|c. 1767|Wallace Collection|"Fragonard" "Swing"
+Thomas Gainsborough|The Blue Boy|c. 1770|Huntington Library|"Gainsborough" "Blue Boy"
+Jacques-Louis David|The Coronation of Napoleon|1805-1807|Louvre|"David" "Coronation of Napoleon"
+Jacques-Louis David|The Death of Marat|1793|Royal Museums of Fine Arts of Belgium|"David" "Death of Marat"
+Jean-Auguste-Dominique Ingres|La Grande Odalisque|1814|Louvre|"Ingres" "Grande Odalisque"
+Jean-Auguste-Dominique Ingres|Portrait of Monsieur Bertin|1832|Louvre|"Ingres" "Bertin"
+Theodore Gericault|The Raft of the Medusa|1818-1819|Louvre|"Gericault" "Raft of the Medusa"
+Eugene Delacroix|Liberty Leading the People|1830|Louvre|"Delacroix" "Liberty Leading"
+Caspar David Friedrich|Wanderer above the Sea of Fog|c. 1818|Hamburger Kunsthalle|"Friedrich" "Wanderer"
+Caspar David Friedrich|The Sea of Ice|1823-1824|Hamburger Kunsthalle|"Friedrich" "Sea of Ice"
+John Constable|The Hay Wain|1821|National Gallery, London|"Constable" "Hay Wain"
+J. M. W. Turner|The Fighting Temeraire|1839|National Gallery, London|"Turner" "Fighting Temeraire"
+J. M. W. Turner|Rain, Steam and Speed|1844|National Gallery, London|"Turner" "Rain Steam"
+Jean-Francois Millet|The Gleaners|1857|Musee d'Orsay|"Millet" "Gleaners"
+Jean-Francois Millet|The Angelus|1857-1859|Musee d'Orsay|"Millet" "Angelus"
+Gustave Courbet|The Desperate Man|c. 1843-1845|Private collection|"Courbet" "Desperate Man"
+Edouard Manet|Olympia|1863|Musee d'Orsay|"Manet" "Olympia"
+Edouard Manet|The Luncheon on the Grass|1863|Musee d'Orsay|"Manet" "Luncheon on the Grass"
+Edouard Manet|A Bar at the Folies-Bergere|1882|Courtauld Gallery|"Manet" "Bar" "Folies"
+Claude Monet|Impression, Sunrise|1872|Musee Marmottan Monet|"Monet" "Impression Sunrise"
+Claude Monet|Woman with a Parasol, facing left|1886|Musee d'Orsay|"Monet" "Parasol" "1886" left
+Claude Monet|The Saint-Lazare Station|1877|Musee d'Orsay|"Monet" "Saint-Lazare" "Orsay"
+Pierre-Auguste Renoir|Bal du moulin de la Galette|1876|Musee d'Orsay|"Renoir" "Moulin de la Galette"
+Pierre-Auguste Renoir|Luncheon of the Boating Party|1881|Phillips Collection|"Renoir" "Boating Party"
+Edgar Degas|The Ballet Class|1874|Musee d'Orsay|"Degas" "Ballet Class" "Orsay"
+Berthe Morisot|The Cradle|1872|Musee d'Orsay|"Morisot" "Cradle"
+Paul Cezanne|The Card Players|c. 1890-1895|Musee d'Orsay|"Cezanne" "Card Players" "Orsay"
+Paul Gauguin|Tahitian Women on the Beach|1891|Musee d'Orsay|"Gauguin" "Tahitian Women" "Beach"
+Georges Seurat|Bathers at Asnieres|1884|National Gallery, London|"Seurat" "Bathers"
+Henri de Toulouse-Lautrec|At the Moulin Rouge|1892-1895|Art Institute of Chicago|"Toulouse-Lautrec" "At the Moulin Rouge" "Google Art Project"
+James McNeill Whistler|Whistler's Mother|1871|Musee d'Orsay|"Whistler" "Mother" "Google Art Project"
+Gustav Klimt|The Kiss|1908-1909|Belvedere|"Klimt" "Kiss" "Google Art Project"
+Gustav Klimt|Judith I|1901|Belvedere|"Klimt" "Judith I"
+Gustav Klimt|Portrait of Adele Bloch-Bauer I|1907|Neue Galerie|"Klimt" "Adele Bloch-Bauer I"
+Egon Schiele|The Family|1918|Belvedere|"Schiele" "Family" "1918"
+Egon Schiele|Portrait of Wally|1912|Leopold Museum|"Schiele" "Wally"
+Edvard Munch|The Scream|1893|National Museum, Oslo|"Munch" "Scream" "1893"
+Edvard Munch|Madonna|1894-1895|National Museum, Oslo|"Munch" "Madonna" "National"
+Edvard Munch|The Sun|1911|Munch Museum|"Munch" "Sun" "1911"
+Vilhelm Hammershoi|Interior with Young Woman Seen from the Back|1904|Randers Museum of Art|"Hammershoi" "Young Woman" "Back"
+Ilya Repin|Barge Haulers on the Volga|1870-1873|Russian Museum|"Repin" "Barge Haulers"
+Ilya Repin|Ivan the Terrible and His Son Ivan|1885|Tretyakov Gallery|"Repin" "Ivan" "1885"
+Valentin Serov|Girl with Peaches|1887|Tretyakov Gallery|"Serov" "Girl with Peaches"
+Isaac Levitan|Golden Autumn|1895|Tretyakov Gallery|"Levitan" "Golden Autumn" "1895"
+Ivan Shishkin|Morning in a Pine Forest|1889|Tretyakov Gallery|"Shishkin" "Morning" "Pine"
+Mikhail Vrubel|The Demon Seated|1890|Tretyakov Gallery|"Vrubel" "Demon Seated"
+# Batch 2 leads (2026-10-16). Never the Met, NGA Washington or Rijksmuseum here (their APIs cover them).
+Leonardo da Vinci|The Last Supper|1495-1498|Santa Maria delle Grazie|"Last Supper" "Leonardo" "Santa Maria delle Grazie"
+Michelangelo|The Creation of Adam|c. 1512|Sistine Chapel|"Creation of Adam" "Michelangelo" Sistine
+Michelangelo|Doni Tondo|c. 1507|Uffizi|"Doni Tondo" "Michelangelo"
+Raphael|The School of Athens|1509-1511|Vatican Museums|"School of Athens" "Raphael"
+Raphael|The Transfiguration|1516-1520|Vatican Museums|"Transfiguration" "Raphael" Vatican
+Raphael|La Fornarina|c. 1518-1519|Palazzo Barberini|"Fornarina" "Raphael"
+Raphael|Portrait of a Young Woman with Unicorn|c. 1506|Galleria Borghese|"Young Woman with Unicorn" "Raphael"
+Sandro Botticelli|Venus and Mars|c. 1485|National Gallery, London|"Venus and Mars" "Botticelli"
+Sandro Botticelli|Portrait of a Young Man|c. 1483|National Gallery, London|"Botticelli" "Portrait of a Young Man" "National Gallery"
+Sandro Botticelli|Pallas and the Centaur|c. 1482|Uffizi|"Pallas and the Centaur" "Botticelli"
+Titian|Danae|1544-1545|Museo di Capodimonte|"Danae" "Titian" Capodimonte
+Titian|Sacred and Profane Love|c. 1514|Galleria Borghese|"Sacred and Profane Love" "Titian"
+Titian|Assumption of the Virgin|1516-1518|Basilica dei Frari|"Assumption" "Titian" Frari
+Titian|Pastoral Concert|c. 1509|Louvre|"Pastoral Concert" OR "Concert champetre" Louvre
+Titian|Diana and Actaeon|1556-1559|National Gallery, London|"Diana and Actaeon" "Titian"
+Titian|The Rape of Europa|1560-1562|Isabella Stewart Gardner Museum|"Rape of Europa" "Titian"
+Giorgione|The Tempest|c. 1508|Gallerie dell'Accademia|"Tempest" "Giorgione"
+Giorgione|Sleeping Venus|c. 1510|Gemaldegalerie Alte Meister|"Sleeping Venus" "Giorgione" Dresden
+Giorgione|The Three Philosophers|c. 1509|Kunsthistorisches Museum|"Three Philosophers" "Giorgione"
+Giorgione|Laura|1506|Kunsthistorisches Museum|"Giorgione" "Laura" Vienna
+Giorgione|La Vecchia|c. 1506|Gallerie dell'Accademia|"Vecchia" "Giorgione"
+Paolo Veronese|The Wedding at Cana|1563|Louvre|"Wedding at Cana" "Veronese"
+Paolo Veronese|The Feast in the House of Levi|1573|Gallerie dell'Accademia|"Feast in the House of Levi" "Veronese"
+Jacopo Tintoretto|The Last Supper|1592-1594|San Giorgio Maggiore|"Last Supper" "Tintoretto" "San Giorgio"
+Jacopo Tintoretto|The Origin of the Milky Way|c. 1575|National Gallery, London|"Origin of the Milky Way" "Tintoretto"
+Andrea Mantegna|Lamentation of Christ|c. 1480|Pinacoteca di Brera|"Lamentation" "Mantegna" Brera
+Andrea Mantegna|The Agony in the Garden|c. 1458|National Gallery, London|"Agony in the Garden" "Mantegna"
+Piero della Francesca|The Baptism of Christ|c. 1448-1450|National Gallery, London|"Baptism of Christ" "Piero della Francesca"
+Piero della Francesca|Portraits of the Duke and Duchess of Urbino|c. 1473-1475|Uffizi|"Piero della Francesca" "Duke and Duchess of Urbino" OR "Federico da Montefeltro" Uffizi
+Piero della Francesca|The Flagellation of Christ|c. 1460|Galleria Nazionale delle Marche|"Flagellation" "Piero della Francesca"
+Piero della Francesca|Resurrection|c. 1465|Museo Civico di Sansepolcro|"Resurrection" "Piero della Francesca" Sansepolcro
+Fra Angelico|The Annunciation|c. 1426|Prado|"Annunciation" "Fra Angelico" Prado
+Fra Angelico|The Annunciation|c. 1440-1445|Museo di San Marco|"Annunciation" "Fra Angelico" "San Marco"
+Giovanni Bellini|Sacred Allegory|c. 1490-1500|Uffizi|"Sacred Allegory" "Bellini"
+Giovanni Bellini|Portrait of Doge Leonardo Loredan|c. 1501|National Gallery, London|"Leonardo Loredan" "Bellini"
+Giovanni Bellini|San Zaccaria Altarpiece|1505|San Zaccaria|"San Zaccaria Altarpiece" "Bellini"
+Cimabue|Maesta|c. 1280|Louvre|"Cimabue" "Maesta" Louvre
+Cimabue|Santa Trinita Maesta|c. 1290-1300|Uffizi|"Cimabue" "Santa Trinita" Uffizi
+Giotto|Ognissanti Madonna|c. 1310|Uffizi|"Ognissanti Madonna" "Giotto"
+Giotto|Lamentation|c. 1305|Scrovegni Chapel|"Lamentation" "Giotto" Scrovegni
+Giotto|The Kiss of Judas|c. 1305|Scrovegni Chapel|"Kiss of Judas" "Giotto"
+Duccio|Maesta|1308-1311|Museo dell'Opera del Duomo, Siena|"Duccio" "Maesta" Siena
+Simone Martini|Annunciation with St. Margaret and St. Ansanus|1333|Uffizi|"Simone Martini" "Annunciation" Uffizi
+Masaccio|The Tribute Money|c. 1425|Brancacci Chapel|"Tribute Money" "Masaccio"
+Masaccio|The Expulsion from the Garden of Eden|c. 1425|Brancacci Chapel|"Expulsion" "Masaccio" Brancacci
+Masaccio|Holy Trinity|c. 1427|Santa Maria Novella|"Holy Trinity" "Masaccio"
+Fra Filippo Lippi|Madonna and Child with Two Angels|c. 1465|Uffizi|"Lippi" "Madonna and Child with Two Angels" Uffizi
+Fra Filippo Lippi|Coronation of the Virgin|1441-1447|Uffizi|"Lippi" "Coronation of the Virgin" Uffizi
+Antonello da Messina|Virgin Annunciate|c. 1476|Galleria Regionale della Sicilia|"Virgin Annunciate" "Antonello"
+Antonello da Messina|Saint Jerome in His Study|c. 1475|National Gallery, London|"Saint Jerome in His Study" "Antonello"
+Antonello da Messina|Portrait of a Man|c. 1475|Louvre|"Antonello da Messina" "Condottiere" Louvre
+Antonello da Messina|Saint Sebastian|c. 1478|Gemaldegalerie Alte Meister|"Saint Sebastian" "Antonello" Dresden
+Carlo Crivelli|The Annunciation, with Saint Emidius|1486|National Gallery, London|"Annunciation" "Crivelli" Emidius
+Pietro Perugino|Delivery of the Keys|1481-1482|Sistine Chapel|"Delivery of the Keys" "Perugino"
+Pietro Perugino|Pieta|c. 1483-1493|Uffizi|"Perugino" "Pieta" Uffizi
+Lorenzo Lotto|Portrait of a Young Man|c. 1530|Gallerie dell'Accademia|"Lotto" "Portrait of a Young Man" Accademia
+Lorenzo Lotto|Portrait of Andrea Odoni|1527|Royal Collection|"Andrea Odoni" "Lotto"
+Correggio|Jupiter and Io|c. 1530|Kunsthistorisches Museum|"Jupiter and Io" "Correggio"
+Correggio|Danae|c. 1531|Galleria Borghese|"Danae" "Correggio"
+Correggio|Leda and the Swan|c. 1532|Gemaldegalerie, Berlin|"Leda and the Swan" "Correggio"
+Correggio|Venus and Cupid with a Satyr|c. 1528|Louvre|"Correggio" "Venus and Cupid with a Satyr"
+Correggio|Adoration of the Shepherds|c. 1530|Gemaldegalerie Alte Meister|"Correggio" "Holy Night" OR "Adoration of the Shepherds" Dresden
+Parmigianino|Madonna with the Long Neck|1534-1540|Uffizi|"Madonna with the Long Neck"
+Parmigianino|Self-portrait in a Convex Mirror|c. 1524|Kunsthistorisches Museum|"Self-portrait in a Convex Mirror" "Parmigianino"
+Parmigianino|Antea|c. 1535|Museo di Capodimonte|"Antea" "Parmigianino"
+Agnolo Bronzino|An Allegory with Venus and Cupid|c. 1545|National Gallery, London|"Allegory with Venus and Cupid" "Bronzino"
+Agnolo Bronzino|Portrait of Eleonora di Toledo with her son Giovanni|c. 1545|Uffizi|"Eleonora di Toledo" "Bronzino" Uffizi
+Agnolo Bronzino|Portrait of Lucrezia Panciatichi|c. 1545|Uffizi|"Lucrezia Panciatichi" "Bronzino"
+Pontormo|Deposition from the Cross|1525-1528|Santa Felicita|"Deposition" "Pontormo" Felicita
+Pontormo|Visitation|c. 1528|Pieve di San Michele, Carmignano|"Visitation" "Pontormo" Carmignano
+Pontormo|Portrait of a Halberdier|c. 1529-1530|J. Paul Getty Museum|"Halberdier" "Pontormo"
+Giuseppe Arcimboldo|Vertumnus|c. 1590|Skokloster Castle|"Vertumnus" "Arcimboldo"
+Giuseppe Arcimboldo|Summer|1563|Kunsthistorisches Museum|"Arcimboldo" "Summer" 1563 Vienna
+Giuseppe Arcimboldo|Winter|1563|Kunsthistorisches Museum|"Arcimboldo" "Winter" 1563 Vienna
+Giuseppe Arcimboldo|The Librarian|c. 1566|Skokloster Castle|"Librarian" "Arcimboldo"
+Giuseppe Arcimboldo|Spring|1573|Louvre|"Arcimboldo" "Spring" Louvre
+Giuseppe Arcimboldo|Autumn|1573|Louvre|"Arcimboldo" "Autumn" Louvre
+Caravaggio|The Calling of Saint Matthew|1599-1600|San Luigi dei Francesi|"Calling of Saint Matthew" "Caravaggio"
+Caravaggio|Judith Beheading Holofernes|c. 1599|Palazzo Barberini|"Judith Beheading Holofernes" "Caravaggio"
+Caravaggio|The Fortune Teller|c. 1595|Louvre|"Fortune Teller" "Caravaggio" Louvre
+Caravaggio|Boy with a Basket of Fruit|c. 1593|Galleria Borghese|"Boy with a Basket of Fruit" "Caravaggio"
+Caravaggio|The Entombment of Christ|1603-1604|Vatican Museums|"Entombment" "Caravaggio" Vatican
+Caravaggio|Death of the Virgin|1606|Louvre|"Death of the Virgin" "Caravaggio"
+Caravaggio|The Cardsharps|c. 1594|Kimbell Art Museum|"Cardsharps" "Caravaggio"
+Caravaggio|David with the Head of Goliath|c. 1610|Galleria Borghese|"David with the Head of Goliath" "Caravaggio" Borghese
+Caravaggio|Narcissus|c. 1597-1599|Palazzo Barberini|"Narcissus" "Caravaggio"
+Caravaggio|The Conversion of Saint Paul|1601|Santa Maria del Popolo|"Conversion" "Saint Paul" "Caravaggio" Popolo
+Caravaggio|The Beheading of Saint John the Baptist|1608|St John's Co-Cathedral|"Beheading of Saint John" "Caravaggio"
+Artemisia Gentileschi|Judith and her Maidservant|c. 1625|Detroit Institute of Arts|"Judith and her Maidservant" "Artemisia" Detroit
+Artemisia Gentileschi|Self-Portrait as the Allegory of Painting|c. 1638|Royal Collection|"Allegory of Painting" "Artemisia Gentileschi"
+Artemisia Gentileschi|Susanna and the Elders|1610|Schloss Weissenstein|"Susanna and the Elders" "Artemisia Gentileschi" Pommersfelden
+Orazio Gentileschi|Danae|c. 1623|J. Paul Getty Museum|"Danae" "Orazio Gentileschi"
+Orazio Gentileschi|Judith and Her Maidservant|c. 1608-1612|Wadsworth Atheneum|"Orazio Gentileschi" "Judith" Wadsworth
+Sofonisba Anguissola|The Chess Game|1555|National Museum, Poznan|"Chess Game" "Anguissola"
+Sofonisba Anguissola|Self-Portrait at the Easel|c. 1556|Lancut Castle|"Anguissola" "Self-Portrait at the Easel"
+Lavinia Fontana|Minerva Dressing|1613|Galleria Borghese|"Minerva" "Lavinia Fontana"
+Jusepe de Ribera|The Clubfoot|1642|Louvre|"Clubfoot" OR "Club-Footed Boy" "Ribera"
+Jusepe de Ribera|Jacob's Dream|1639|Prado|"Jacob's Dream" "Ribera"
+Jusepe de Ribera|Magdalena Ventura with Her Husband|1631|Hospital de Tavera|"Magdalena Ventura" "Ribera"
+Guercino|Et in Arcadia ego|c. 1618-1622|Palazzo Barberini|"Et in Arcadia ego" "Guercino"
+Guercino|Aurora|1621|Casino Ludovisi|"Aurora" "Guercino" Ludovisi
+Guido Reni|Aurora|1614|Casino Rospigliosi|"Aurora" "Guido Reni" Rospigliosi
+Guido Reni|Saint Michael the Archangel|c. 1636|Santa Maria della Concezione|"Michael the Archangel" "Guido Reni"
+Annibale Carracci|The Bean Eater|c. 1585|Galleria Colonna|"Bean Eater" "Carracci"
+Annibale Carracci|Flight into Egypt|1604|Galleria Doria Pamphilj|"Flight into Egypt" "Annibale Carracci"
+Salvator Rosa|Self-Portrait|c. 1645|National Gallery, London|"Salvator Rosa" "Self-Portrait" "National Gallery"
+Canaletto|The Stonemason's Yard|c. 1725|National Gallery, London|"Stonemason's Yard" "Canaletto"
+Canaletto|The Entrance to the Grand Canal, Venice|c. 1730|Museum of Fine Arts, Houston|"Canaletto" "Entrance to the Grand Canal" Houston
+Canaletto|The Grand Canal and the Church of the Salute|1730|Museum of Fine Arts, Houston|"Canaletto" "Church of the Salute" Houston
+Canaletto|Bucentaur's return to the pier by the Palazzo Ducale|c. 1730|Pushkin Museum|"Canaletto" "Bucentaur" Pushkin
+Francesco Guardi|The Lagoon with Gondolas|c. 1765|Poldi Pezzoli Museum|"Guardi" "Lagoon" "Poldi Pezzoli"
+Francesco Guardi|Il Ridotto|c. 1755|Ca' Rezzonico|"Guardi" "Ridotto" Rezzonico
+Bernardo Bellotto|Dresden from the Right Bank of the Elbe|1748|Gemaldegalerie Alte Meister|"Bellotto" "Dresden" "Right Bank of the Elbe"
+Bernardo Bellotto|The Ruins of the Old Kreuzkirche, Dresden|1765|Gemaldegalerie Alte Meister|"Bellotto" "Kreuzkirche" Dresden
+Bernardo Bellotto|View of Warsaw from Praga|1770|Royal Castle, Warsaw|"Bellotto" "Warsaw from Praga"
+Giovanni Battista Tiepolo|The Banquet of Cleopatra|1743-1744|National Gallery of Victoria|"Banquet of Cleopatra" "Tiepolo"
+Giovanni Battista Tiepolo|Apollo and the Continents|1752-1753|Wurzburg Residence|"Tiepolo" "Wurzburg" OR "Würzburg" ceiling Apollo
+Rosalba Carriera|Self-Portrait as Winter|c. 1731|Gemaldegalerie Alte Meister|"Rosalba Carriera" "Winter" Dresden
+Francesco Hayez|The Kiss|1859|Pinacoteca di Brera|"Hayez" "The Kiss" OR "Il bacio" Brera
+Giovanni Boldini|Portrait of Giuseppe Verdi|1886|Casa di Riposo per Musicisti|"Boldini" "Giuseppe Verdi" 1886
+Giovanni Boldini|Portrait of the Marchesa Luisa Casati|1908|Galleria Nazionale d'Arte Moderna|"Boldini" "Luisa Casati" 1908
+Giovanni Fattori|La Rotonda dei Bagni Palmieri|1866|Galleria d'arte moderna, Florence|"Fattori" "Rotonda" "Palmieri"
+Giuseppe De Nittis|Breakfast in the Garden|c. 1883|Pinacoteca De Nittis|"De Nittis" "Breakfast in the Garden" OR "Colazione in giardino"
+Giovanni Segantini|The Punishment of Lust|1891|Walker Art Gallery|"Punishment of Lust" "Segantini"
+Giovanni Segantini|The Bad Mothers|1894|Belvedere|"Bad Mothers" "Segantini"
+Giovanni Segantini|Ave Maria a Trasbordo|1886|Segantini Museum|"Segantini" "Ave Maria" Trasbordo
+Umberto Boccioni|The City Rises|1910|Museum of Modern Art|"City Rises" "Boccioni"
+Umberto Boccioni|The Street Enters the House|1911|Sprengel Museum|"Street Enters the House" "Boccioni"
+Umberto Boccioni|States of Mind: The Farewells|1911|Museum of Modern Art|"Boccioni" "Farewells" MoMA
+Umberto Boccioni|Dynamism of a Cyclist|1913|Peggy Guggenheim Collection|"Dynamism of a Cyclist" "Boccioni"
+Jan van Eyck|The Ghent Altarpiece|1432|Saint Bavo's Cathedral|"Ghent Altarpiece" "van Eyck" open
+Jan van Eyck|Madonna of Chancellor Rolin|c. 1435|Louvre|"Chancellor Rolin" "van Eyck"
+Jan van Eyck|Portrait of a Man in a Red Turban|1433|National Gallery, London|"Man in a Red Turban" OR "Man in a Turban" "van Eyck"
+Jan van Eyck|Madonna with Canon van der Paele|1436|Groeningemuseum|"Canon van der Paele" "van Eyck"
+Rogier van der Weyden|Saint Luke Drawing the Virgin|c. 1435-1440|Museum of Fine Arts, Boston|"Saint Luke Drawing the Virgin" "van der Weyden" Boston
+Rogier van der Weyden|The Last Judgment|c. 1445-1450|Hospices de Beaune|"Last Judgment" "van der Weyden" Beaune
+Rogier van der Weyden|Portrait of a Young Woman|c. 1440|Gemaldegalerie, Berlin|"van der Weyden" "Portrait of a Young Woman" Berlin
+Hugo van der Goes|Portinari Altarpiece|c. 1475|Uffizi|"Portinari Altarpiece" OR "Portinari Triptych" "van der Goes"
+Hugo van der Goes|Death of the Virgin|c. 1480|Groeningemuseum|"Death of the Virgin" "van der Goes"
+Hugo van der Goes|Monforte Altarpiece|c. 1470|Gemaldegalerie, Berlin|"Monforte Altarpiece" "van der Goes"
+Hans Memling|Portrait of a Man with a Roman Coin|c. 1480|Royal Museum of Fine Arts Antwerp|"Memling" "Roman Coin" OR "Roman medal"
+Hans Memling|Diptych of Maarten van Nieuwenhove|1487|Sint-Janshospitaal|"Maarten van Nieuwenhove" "Memling"
+Hans Memling|The Last Judgment|c. 1467-1471|National Museum, Gdansk|"Last Judgment" "Memling" Gdansk
+Hans Memling|Portrait of a Young Woman|1480|Sint-Janshospitaal|"Memling" "Sibylla Sambetha" OR "Portrait of a Young Woman" Bruges
+Hans Memling|Triptych of Earthly Vanity and Divine Salvation|c. 1485|Musee des Beaux-Arts de Strasbourg|"Memling" "Vanity" Strasbourg
+Gerard David|The Judgement of Cambyses|1498|Groeningemuseum|"Judgement of Cambyses" OR "Judgment of Cambyses" "Gerard David"
+Gerard David|The Virgin among the Virgins|1509|Musee des Beaux-Arts de Rouen|"Gerard David" "Virgin among the Virgins" OR "Virgo inter Virgines" Rouen
+Petrus Christus|Portrait of a Young Girl|c. 1470|Gemaldegalerie, Berlin|"Portrait of a Young Girl" "Petrus Christus"
+Dirck Bouts|The Last Supper|1464-1468|St. Peter's Church, Leuven|"Last Supper" "Bouts" Leuven
+Dirck Bouts|Portrait of a Man|1462|National Gallery, London|"Bouts" "Portrait of a Man" 1462 "National Gallery"
+Quentin Massys|The Moneylender and His Wife|1514|Louvre|"Moneylender and His Wife" "Massys" OR "Matsys"
+Quentin Massys|The Ugly Duchess|c. 1513|National Gallery, London|"Ugly Duchess" "Massys" OR "Matsys"
+Joachim Patinir|Charon Crossing the Styx|c. 1520-1524|Prado|"Charon" "Patinir"
+Joachim Patinir|Landscape with Saint Jerome|c. 1516-1517|Prado|"Patinir" "Saint Jerome" Prado
+Matthias Grunewald|Isenheim Altarpiece|1512-1516|Unterlinden Museum|"Isenheim Altarpiece" "Grunewald" OR "Grünewald" Crucifixion
+Hans Baldung Grien|Three Ages of the Woman and Death|1510|Kunsthistorisches Museum|"Three Ages" "Baldung" Vienna
+Hans Baldung Grien|Death and the Maiden|1517|Kunstmuseum Basel|"Death and the Maiden" "Baldung" Basel
+Albrecht Altdorfer|The Battle of Alexander at Issus|1529|Alte Pinakothek|"Battle of Alexander" "Altdorfer"
+Albrecht Altdorfer|Danube Landscape near Regensburg|c. 1522-1525|Alte Pinakothek|"Danube Landscape" "Altdorfer"
+Albrecht Altdorfer|Susanna and the Elders|1526|Alte Pinakothek|"Susanna" "Altdorfer"
+Lucas van Leyden|The Last Judgment|1526-1527|Museum De Lakenhal|"Last Judgment" "Lucas van Leyden"
+Lucas van Leyden|The Card Players|c. 1520|Wilton House|"Card Players" "Lucas van Leyden"
+Jan Gossaert|Danae|1527|Alte Pinakothek|"Danae" "Gossaert"
+Jan Gossaert|The Adoration of the Kings|1510-1515|National Gallery, London|"Adoration of the Kings" "Gossaert"
+Hieronymus Bosch|The Haywain Triptych|c. 1516|Prado|"Haywain" "Bosch" Prado
+Hieronymus Bosch|The Temptation of St Anthony|c. 1501|Museu Nacional de Arte Antiga|"Temptation of St Anthony" "Bosch" Lisbon
+Hieronymus Bosch|The Seven Deadly Sins and the Four Last Things|c. 1500|Prado|"Seven Deadly Sins" "Bosch"
+Hieronymus Bosch|Ship of Fools|c. 1500|Louvre|"Ship of Fools" "Bosch"
+Hieronymus Bosch|The Adoration of the Magi|c. 1494|Prado|"Adoration of the Magi" "Bosch" Prado
+Pieter Bruegel the Elder|Netherlandish Proverbs|1559|Gemaldegalerie, Berlin|"Netherlandish Proverbs" "Bruegel"
+Pieter Bruegel the Elder|Children's Games|1560|Kunsthistorisches Museum|"Children's Games" "Bruegel"
+Pieter Bruegel the Elder|The Fight Between Carnival and Lent|1559|Kunsthistorisches Museum|"Carnival and Lent" "Bruegel"
+Pieter Bruegel the Elder|Landscape with the Fall of Icarus|c. 1560|Royal Museums of Fine Arts of Belgium|"Fall of Icarus" "Bruegel"
+Pieter Bruegel the Elder|The Return of the Herd|1565|Kunsthistorisches Museum|"Return of the Herd" "Bruegel"
+Pieter Bruegel the Elder|The Gloomy Day|1565|Kunsthistorisches Museum|"Gloomy Day" "Bruegel"
+Pieter Bruegel the Elder|The Peasant Dance|c. 1568|Kunsthistorisches Museum|"Peasant Dance" "Bruegel"
+Pieter Bruegel the Elder|The Triumph of Death|c. 1562|Prado|"Triumph of Death" "Bruegel"
+Pieter Bruegel the Elder|The Procession to Calvary|1564|Kunsthistorisches Museum|"Procession to Calvary" "Bruegel"
+Pieter Bruegel the Elder|The Blind Leading the Blind|1568|Museo di Capodimonte|"Blind Leading the Blind" "Bruegel"
+Pieter Bruegel the Elder|The Magpie on the Gallows|1568|Hessisches Landesmuseum|"Magpie on the Gallows" "Bruegel"
+Pieter Bruegel the Elder|The Census at Bethlehem|1566|Royal Museums of Fine Arts of Belgium|"Census at Bethlehem" "Bruegel"
+Pieter Bruegel the Elder|The Land of Cockaigne|1567|Alte Pinakothek|"Land of Cockaigne" "Bruegel"
+Jan Brueghel the Elder|Flowers in a Wooden Vessel|c. 1606-1607|Kunsthistorisches Museum|"Jan Brueghel" "Flowers in a Wooden Vessel"
+Jan Brueghel the Elder|The Entry of the Animals into Noah's Ark|1613|J. Paul Getty Museum|"Noah's Ark" "Brueghel" Getty
+Jan Brueghel the Elder|The Sense of Sight|1617|Prado|"Sense of Sight" "Brueghel" Prado
+Jacob Jordaens|The King Drinks|c. 1640|Royal Museums of Fine Arts of Belgium|"King Drinks" "Jordaens" Brussels
+Jacob Jordaens|As the Old Sang, So the Young Pipe|1638|Royal Museum of Fine Arts Antwerp|"Jordaens" "As the Old Sang" Antwerp
+David Teniers the Younger|Archduke Leopold Wilhelm in his Gallery in Brussels|c. 1651|Kunsthistorisches Museum|"Teniers" "Leopold Wilhelm" gallery Vienna
+Peter Paul Rubens|The Descent from the Cross|1612-1614|Cathedral of Our Lady, Antwerp|"Descent from the Cross" "Rubens" Antwerp
+Peter Paul Rubens|The Elevation of the Cross|1610-1611|Cathedral of Our Lady, Antwerp|"Elevation of the Cross" OR "Raising of the Cross" "Rubens"
+Peter Paul Rubens|The Massacre of the Innocents|c. 1611-1612|Art Gallery of Ontario|"Massacre of the Innocents" "Rubens" Ontario
+Peter Paul Rubens|The Garden of Love|c. 1633|Prado|"Garden of Love" "Rubens"
+Peter Paul Rubens|Het Pelsken|c. 1636-1638|Kunsthistorisches Museum|"Pelsken" OR "Het Pelsken" "Rubens"
+Peter Paul Rubens|The Judgement of Paris|c. 1636|National Gallery, London|"Judgement of Paris" "Rubens" "National Gallery"
+Peter Paul Rubens|Samson and Delilah|c. 1609|National Gallery, London|"Samson and Delilah" "Rubens"
+Peter Paul Rubens|The Rape of the Daughters of Leucippus|c. 1618|Alte Pinakothek|"Daughters of Leucippus" "Rubens"
+Peter Paul Rubens|Landscape with a Rainbow|c. 1636|Wallace Collection|"Rubens" "Rainbow Landscape" Wallace
+Anthony van Dyck|Charles I at the Hunt|c. 1635|Louvre|"Charles I" "van Dyck" Louvre hunt
+Anthony van Dyck|Equestrian Portrait of Charles I|c. 1637-1638|National Gallery, London|"Equestrian Portrait of Charles I" "van Dyck"
+Frans Hals|The Laughing Cavalier|1624|Wallace Collection|"Laughing Cavalier" "Hals"
+Frans Hals|Malle Babbe|c. 1633|Gemaldegalerie, Berlin|"Malle Babbe" "Hals"
+Frans Hals|Banquet of the Officers of the St George Militia Company|1616|Frans Hals Museum|"Hals" "Banquet of the Officers" 1616
+Frans Hals|The Gypsy Girl|c. 1628|Louvre|"Gypsy Girl" "Hals" Louvre
+Frans Hals|Regentesses of the Old Men's Almshouse|1664|Frans Hals Museum|"Regentesses" "Hals"
+Judith Leyster|The Proposition|1631|Mauritshuis|"Proposition" "Leyster"
+Johannes Vermeer|The Procuress|1656|Gemaldegalerie Alte Meister|"Procuress" "Vermeer"
+Johannes Vermeer|Girl Reading a Letter at an Open Window|c. 1657-1659|Gemaldegalerie Alte Meister|"Girl Reading a Letter" "Vermeer"
+Johannes Vermeer|The Lacemaker|c. 1669-1670|Louvre|"Lacemaker" "Vermeer"
+Johannes Vermeer|The Geographer|1669|Stadel Museum|"Geographer" "Vermeer"
+Johannes Vermeer|The Music Lesson|c. 1662-1665|Royal Collection|"Music Lesson" "Vermeer"
+Johannes Vermeer|Woman with a Pearl Necklace|c. 1664|Gemaldegalerie, Berlin|"Pearl Necklace" "Vermeer"
+Johannes Vermeer|The Glass of Wine|c. 1660|Gemaldegalerie, Berlin|"Glass of Wine" "Vermeer"
+Johannes Vermeer|Diana and Her Companions|c. 1655|Mauritshuis|"Diana and Her Companions" "Vermeer"
+Johannes Vermeer|The Concert|c. 1664|Isabella Stewart Gardner Museum|"The Concert" "Vermeer" Gardner
+Johannes Vermeer|A Lady Seated at a Virginal|c. 1670-1672|National Gallery, London|"Lady Seated at a Virginal" "Vermeer"
+Johannes Vermeer|A Young Woman Standing at a Virginal|c. 1670-1672|National Gallery, London|"Young Woman Standing at a Virginal" "Vermeer"
+Johannes Vermeer|The Guitar Player|c. 1672|Kenwood House|"Guitar Player" "Vermeer"
+Johannes Vermeer|Christ in the House of Martha and Mary|c. 1655|National Galleries of Scotland|"Martha and Mary" "Vermeer"
+Johannes Vermeer|Mistress and Maid|c. 1667|Frick Collection|"Mistress and Maid" "Vermeer"
+Johannes Vermeer|Officer and Laughing Girl|c. 1657|Frick Collection|"Officer and Laughing Girl" "Vermeer"
+Rembrandt van Rijn|Belshazzar's Feast|c. 1635-1638|National Gallery, London|"Belshazzar's Feast" "Rembrandt"
+Rembrandt van Rijn|Self Portrait with Two Circles|c. 1665-1669|Kenwood House|"Two Circles" "Rembrandt"
+Rembrandt van Rijn|Bathsheba at Her Bath|1654|Louvre|"Bathsheba" "Rembrandt" Louvre
+Rembrandt van Rijn|The Polish Rider|c. 1655|Frick Collection|"Polish Rider" "Rembrandt"
+Rembrandt van Rijn|Saskia as Flora|1634|Hermitage|"Saskia as Flora" OR "Flora" "Rembrandt" Hermitage 1634
+Rembrandt van Rijn|The Blinding of Samson|1636|Stadel Museum|"Blinding of Samson" "Rembrandt"
+Rembrandt van Rijn|Susanna and the Elders|1647|Gemaldegalerie, Berlin|"Susanna" "Rembrandt" Berlin 1647
+Rembrandt van Rijn|Self-Portrait|1669|Mauritshuis|"Rembrandt" "Self-portrait" 1669 Mauritshuis
+Rembrandt van Rijn|Portrait of Jan Six|1654|Six Collection|"Jan Six" "Rembrandt" 1654
+Rembrandt van Rijn|Simeon's Song of Praise|1631|Mauritshuis|"Simeon" "Rembrandt" Mauritshuis
+Rembrandt van Rijn|The Abduction of Europa|1632|J. Paul Getty Museum|"Abduction of Europa" "Rembrandt"
+Rembrandt van Rijn|Lucretia|1666|Minneapolis Institute of Art|"Lucretia" "Rembrandt" Minneapolis
+Pieter de Hooch|The Courtyard of a House in Delft|1658|National Gallery, London|"Courtyard of a House in Delft" "de Hooch"
+Pieter de Hooch|A Woman Peeling Apples|c. 1663|Wallace Collection|"Woman Peeling Apples" "de Hooch"
+Gerard ter Borch|Woman Writing a Letter|c. 1655|Mauritshuis|"Woman Writing a Letter" "ter Borch"
+Gabriel Metsu|Man Writing a Letter|c. 1664-1666|National Gallery of Ireland|"Man Writing a Letter" "Metsu"
+Gabriel Metsu|Woman Reading a Letter|c. 1664-1666|National Gallery of Ireland|"Woman Reading a Letter" "Metsu"
+Nicolaes Maes|The Idle Servant|1655|National Gallery, London|"Idle Servant" "Maes"
+Carel Fabritius|The Goldfinch|1654|Mauritshuis|"Goldfinch" "Fabritius"
+Carel Fabritius|A View of Delft|1652|National Gallery, London|"Fabritius" "View of Delft"
+Carel Fabritius|The Sentry|1654|Staatliches Museum Schwerin|"Sentry" "Fabritius"
+Paulus Potter|The Bull|1647|Mauritshuis|"The Bull" "Potter" Mauritshuis
+Meindert Hobbema|The Avenue at Middelharnis|1689|National Gallery, London|"Avenue at Middelharnis" "Hobbema"
+Jacob van Ruisdael|View of Haarlem with Bleaching Grounds|c. 1670-1675|Mauritshuis|"Ruisdael" "Haarlem" "Bleaching" Mauritshuis
+Jacob van Ruisdael|The Jewish Cemetery|c. 1654-1655|Detroit Institute of Arts|"Jewish Cemetery" "Ruisdael" Detroit
+Aelbert Cuyp|River Landscape with Horseman and Peasants|c. 1658-1660|National Gallery, London|"Cuyp" "River Landscape with Horseman" "National Gallery"
+Jan van Goyen|View of Leiden|1643|Alte Pinakothek|"van Goyen" "Leiden" Pinakothek
+Willem Kalf|Still Life with a Nautilus Cup|1662|Thyssen-Bornemisza Museum|"Nautilus Cup" "Kalf"
+Pieter Claesz|Vanitas Still Life|1630|Mauritshuis|"Vanitas" "Pieter Claesz" Mauritshuis
+Willem Claesz Heda|Breakfast Table with Blackberry Pie|1631|Gemaldegalerie Alte Meister|"Heda" "Blackberry Pie" OR "Brombeerpastete"
+Ambrosius Bosschaert|Bouquet of Flowers in a Stone Niche|1618|Mauritshuis|"Bosschaert" "Stone Niche" OR "Vase of Flowers in a Window" Mauritshuis
+Clara Peeters|Still Life with Cheeses, Almonds and Pretzels|c. 1615|Mauritshuis|"Clara Peeters" "Cheeses" Mauritshuis
+Gerrit Dou|The Dropsical Woman|1663|Louvre|"Dropsical Woman" "Dou"
+Gerrit Dou|The Young Mother|1658|Mauritshuis|"Young Mother" "Dou" Mauritshuis
+Pieter Jansz Saenredam|Interior of the Buurkerk at Utrecht|1644|National Gallery, London|"Saenredam" "Buurkerk"
+Emanuel de Witte|Adriana van Heusden and Daughter at the Fishmarket|c. 1662|National Gallery, London|"de Witte" "Fishmarket" OR "Fish Market" "National Gallery"
+Diego Velazquez|Las Hilanderas|c. 1657|Prado|"Hilanderas" OR "Spinners" "Velazquez"
+Diego Velazquez|The Triumph of Bacchus|1628-1629|Prado|"Triumph of Bacchus" OR "Los borrachos" "Velazquez"
+Diego Velazquez|Portrait of Innocent X|1650|Galleria Doria Pamphilj|"Innocent X" "Velazquez"
+Diego Velazquez|The Waterseller of Seville|c. 1620|Apsley House|"Waterseller" "Velazquez"
+Diego Velazquez|Old Woman Frying Eggs|1618|National Galleries of Scotland|"Old Woman Frying Eggs" OR "Old Woman Cooking Eggs" "Velazquez"
+Diego Velazquez|Prince Baltasar Carlos on Horseback|c. 1635|Prado|"Baltasar Carlos on Horseback" "Velazquez"
+Diego Velazquez|Vulcan's Forge|1630|Prado|"Vulcan's Forge" OR "Forge of Vulcan" "Velazquez"
+Francisco de Zurbaran|Saint Serapion|1628|Wadsworth Atheneum|"Saint Serapion" "Zurbaran"
+Francisco de Zurbaran|Still Life with Lemons, Oranges and a Rose|1633|Norton Simon Museum|"Zurbaran" "Lemons, Oranges" OR "Lemons Oranges" Norton Simon
+Francisco de Zurbaran|Agnus Dei|c. 1635-1640|Prado|"Agnus Dei" "Zurbaran" Prado
+Bartolome Esteban Murillo|The Young Beggar|c. 1645-1650|Louvre|"Young Beggar" "Murillo"
+Bartolome Esteban Murillo|The Immaculate Conception of Los Venerables|c. 1678|Prado|"Immaculate Conception" "Venerables" "Murillo"
+El Greco|The Burial of the Count of Orgaz|1586-1588|Iglesia de Santo Tome|"Burial of the Count of Orgaz" "El Greco"
+El Greco|The Disrobing of Christ|1577-1579|Toledo Cathedral|"Disrobing of Christ" OR "El Expolio" "El Greco" Toledo
+El Greco|Christ Driving the Money Changers from the Temple|c. 1600|National Gallery, London|"Money Changers" "El Greco" "National Gallery"
+El Greco|The Adoration of the Shepherds|1612-1614|Prado|"Adoration of the Shepherds" "El Greco" Prado
+Francisco Goya|The Nude Maja|c. 1797-1800|Prado|"Nude Maja" OR "Maja desnuda" "Goya"
+Francisco Goya|The Second of May 1808|1814|Prado|"Second of May 1808" OR "Charge of the Mamelukes" "Goya"
+Francisco Goya|Charles IV of Spain and His Family|1800-1801|Prado|"Charles IV of Spain and His Family" OR "Familia de Carlos IV" "Goya"
+Francisco Goya|The Parasol|1777|Prado|"Parasol" OR "El quitasol" "Goya"
+Francisco Goya|Witches' Sabbath|1798|Museo Lazaro Galdiano|"Witches' Sabbath" OR "Aquelarre" "Goya" 1798
+Francisco Goya|The Dog|1819-1823|Prado|"The Dog" OR "El perro" "Goya" Prado
+Francisco Goya|Witches' Sabbath (The Great He-Goat)|1821-1823|Prado|"Great He-Goat" OR "Aquelarre" "Goya" Prado 1823
+Francisco Goya|Fight with Cudgels|1820-1823|Prado|"Fight with Cudgels" OR "Duelo a garrotazos" "Goya"
+Francisco Goya|The Colossus|c. 1808-1812|Prado|"Colossus" "Goya" Prado
+Francisco Goya|Portrait of the Duchess of Alba|1797|Hispanic Society of America|"Duchess of Alba" "Goya" 1797 "Hispanic Society"
+Francisco Goya|The Straw Manikin|1791-1792|Prado|"Straw Manikin" OR "El pelele" "Goya"
+Joaquin Sorolla|Walk on the Beach|1909|Museo Sorolla|"Sorolla" "Walk on the Beach" OR "Paseo a orillas del mar"
+Joaquin Sorolla|Sad Inheritance|1899|Fundacion Bancaja|"Sad Inheritance" OR "Triste herencia" "Sorolla"
+Joaquin Sorolla|Boys on the Beach|1909|Prado|"Boys on the Beach" OR "Chicos en la playa" "Sorolla"
+Joaquin Sorolla|Sewing the Sail|1896|Ca' Pesaro|"Sewing the Sail" "Sorolla"
+Joaquin Sorolla|Children on the Beach|1910|Prado|"Sorolla" "Children on the Beach" OR "Ninos en la playa" Prado 1910
+Ramon Casas|Ramon Casas and Pere Romeu on a Tandem|1897|Museu Nacional d'Art de Catalunya|"Casas" "Tandem" Romeu
+Ramon Casas|La carga|1899|Museu Comarcal de la Garrotxa|"Casas" "La carga" OR "The Charge" 1899
+Jean-Antoine Watteau|Pilgrimage to Cythera|1717|Louvre|"Pilgrimage to Cythera" OR "Embarkation for Cythera" "Watteau" Louvre
+Jean-Antoine Watteau|Pierrot|c. 1718-1719|Louvre|"Watteau" "Pierrot" OR "Gilles" Louvre
+Jean-Antoine Watteau|The Shop Sign of Gersaint|1720-1721|Charlottenburg Palace|"Gersaint" "Watteau"
+Jean-Baptiste-Simeon Chardin|The Ray|1728|Louvre|"The Ray" OR "La Raie" "Chardin"
+Jean-Baptiste-Simeon Chardin|Soap Bubbles|c. 1733-1734|Los Angeles County Museum of Art|"Soap Bubbles" "Chardin" LACMA
+Jean-Baptiste-Simeon Chardin|The Young Schoolmistress|c. 1735-1736|National Gallery, London|"Young Schoolmistress" "Chardin"
+Jean-Baptiste-Simeon Chardin|Boy with a Spinning Top|c. 1738|Louvre|"Spinning Top" "Chardin" Louvre
+Jean-Baptiste-Simeon Chardin|Saying Grace|c. 1740|Louvre|"Saying Grace" OR "Benedicite" "Chardin" Louvre
+Francois Boucher|Diana Leaving Her Bath|1742|Louvre|"Diana Leaving Her Bath" OR "Diane sortant du bain" "Boucher"
+Francois Boucher|Madame de Pompadour|1756|Alte Pinakothek|"Madame de Pompadour" "Boucher" 1756 Munich
+Jean-Honore Fragonard|The Bolt|c. 1777|Louvre|"The Bolt" OR "Le Verrou" "Fragonard"
+Jean-Honore Fragonard|The Progress of Love: The Meeting|1771-1773|Frick Collection|"Fragonard" "Progress of Love" "Meeting" Frick
+Jean-Baptiste Greuze|The Broken Pitcher|c. 1771|Louvre|"Broken Pitcher" OR "La Cruche cassee" "Greuze"
+Jean-Baptiste Greuze|The Village Bride|1761|Louvre|"Village Bride" OR "Accordee de village" "Greuze"
+Hubert Robert|Imaginary View of the Grande Galerie of the Louvre in Ruins|1796|Louvre|"Hubert Robert" "Grande Galerie" ruins
+Elisabeth Louise Vigee Le Brun|Self-portrait in a Straw Hat|1782|National Gallery, London|"Straw Hat" "Vigee" OR "Vigée" "National Gallery"
+Elisabeth Louise Vigee Le Brun|Marie Antoinette with a Rose|1783|Palace of Versailles|"Marie Antoinette with a Rose" OR "Marie-Antoinette a la rose" "Vigee" OR "Vigée"
+Elisabeth Louise Vigee Le Brun|Self-Portrait with Her Daughter Julie|1786|Louvre|"Vigee" OR "Vigée" "Self-portrait with her daughter" 1786 Louvre
+Jacques-Louis David|Oath of the Horatii|1784|Louvre|"Oath of the Horatii" "David"
+Jacques-Louis David|Napoleon Crossing the Alps|1801|Chateau de Malmaison|"Napoleon Crossing the Alps" "David" Malmaison
+Jacques-Louis David|Portrait of Madame Recamier|1800|Louvre|"Madame Recamier" OR "Madame Récamier" "David" Louvre
+Jacques-Louis David|The Intervention of the Sabine Women|1799|Louvre|"Sabine Women" "David" Louvre
+Jacques-Louis David|The Lictors Bring to Brutus the Bodies of His Sons|1789|Louvre|"Lictors" "Brutus" "David"
+Jacques-Louis David|Leonidas at Thermopylae|1814|Louvre|"Leonidas at Thermopylae" "David"
+Jean-Auguste-Dominique Ingres|The Valpincon Bather|1808|Louvre|"Valpincon Bather" OR "Valpinçon" "Ingres"
+Jean-Auguste-Dominique Ingres|The Turkish Bath|1862|Louvre|"Turkish Bath" "Ingres"
+Jean-Auguste-Dominique Ingres|Napoleon I on His Imperial Throne|1806|Musee de l'Armee|"Napoleon I on His Imperial Throne" "Ingres"
+Jean-Auguste-Dominique Ingres|The Apotheosis of Homer|1827|Louvre|"Apotheosis of Homer" "Ingres"
+Jean-Auguste-Dominique Ingres|Comtesse d'Haussonville|1845|Frick Collection|"Haussonville" "Ingres"
+Jean-Auguste-Dominique Ingres|Madame Moitessier|1856|National Gallery, London|"Madame Moitessier" "Ingres" "National Gallery"
+Jean-Auguste-Dominique Ingres|Oedipus and the Sphinx|1808|Louvre|"Oedipus and the Sphinx" "Ingres" Louvre
+Jean-Auguste-Dominique Ingres|The Source|1856|Musee d'Orsay|"The Source" OR "La Source" "Ingres" Orsay
+Antoine-Jean Gros|Bonaparte Visiting the Plague Victims of Jaffa|1804|Louvre|"Plague" "Jaffa" "Gros"
+Anne-Louis Girodet|The Sleep of Endymion|1791|Louvre|"Sleep of Endymion" "Girodet"
+Anne-Louis Girodet|The Entombment of Atala|1808|Louvre|"Atala" "Girodet"
+Pierre-Paul Prud'hon|Justice and Divine Vengeance Pursuing Crime|1808|Louvre|"Justice and Divine Vengeance" "Prud'hon"
+Theodore Gericault|The Charging Chasseur|1812|Louvre|"Charging Chasseur" OR "Officier de chasseurs" "Gericault" OR "Géricault"
+Theodore Gericault|The Wounded Cuirassier|1814|Louvre|"Wounded Cuirassier" "Gericault" OR "Géricault"
+Theodore Gericault|Portrait of a Kleptomaniac|c. 1822|Museum of Fine Arts, Ghent|"Kleptomaniac" "Gericault" OR "Géricault"
+Theodore Gericault|The Derby at Epsom|1821|Louvre|"Epsom" "Derby" "Gericault" OR "Géricault"
+Eugene Delacroix|The Death of Sardanapalus|1827|Louvre|"Death of Sardanapalus" "Delacroix"
+Eugene Delacroix|The Massacre at Chios|1824|Louvre|"Massacre at Chios" "Delacroix"
+Eugene Delacroix|Women of Algiers in their Apartment|1834|Louvre|"Women of Algiers" "Delacroix" 1834
+Eugene Delacroix|The Barque of Dante|1822|Louvre|"Barque of Dante" OR "Dante and Virgil" "Delacroix" Louvre
+Eugene Delacroix|Christ on the Sea of Galilee|1854|Walters Art Museum|"Delacroix" "Sea of Galilee" Walters
+Eugene Delacroix|Combat of the Giaour and Hassan|1826|Art Institute of Chicago|"Giaour" "Delacroix" Chicago
+Eugene Delacroix|Self-Portrait with Green Vest|c. 1837|Louvre|"Delacroix" "Self-portrait" "Green Vest" OR "gilet vert"
+Paul Delaroche|The Execution of Lady Jane Grey|1833|National Gallery, London|"Lady Jane Grey" "Delaroche"
+Paul Delaroche|Napoleon Crossing the Alps|1850|Louvre|"Delaroche" "Napoleon Crossing the Alps" OR "Bonaparte franchissant les Alpes" Louvre
+Jean-Baptiste-Camille Corot|Souvenir de Mortefontaine|1864|Louvre|"Souvenir de Mortefontaine" "Corot"
+Jean-Baptiste-Camille Corot|Woman with a Pearl|c. 1868-1870|Louvre|"Woman with a Pearl" OR "Femme a la perle" "Corot"
+Jean-Baptiste-Camille Corot|The Bridge at Narni|1826|Louvre|"Bridge at Narni" "Corot" Louvre
+Jean-Francois Millet|The Sower|1850|Museum of Fine Arts, Boston|"The Sower" "Millet" Boston
+Jean-Francois Millet|Spring|1868-1873|Musee d'Orsay|"Millet" "Spring" OR "Le Printemps" Orsay 1873
+Jean-Francois Millet|The Winnower|c. 1847-1848|National Gallery, London|"Winnower" "Millet"
+Theodore Rousseau|An Avenue, Forest of L'Isle-Adam|1849|Musee d'Orsay|"Rousseau" "L'Isle-Adam" OR "Isle-Adam" Orsay
+Charles-Francois Daubigny|The Harvest|1851|Musee d'Orsay|"Daubigny" "Harvest" OR "La Moisson" Orsay
+Rosa Bonheur|Ploughing in the Nivernais|1849|Musee d'Orsay|"Ploughing in the Nivernais" OR "Labourage nivernais" "Bonheur"
+Honore Daumier|The Third-Class Carriage|c. 1862-1864|National Gallery of Canada|"Third-Class Carriage" "Daumier" Ottawa
+Honore Daumier|The Laundress|c. 1863|Musee d'Orsay|"Laundress" OR "Blanchisseuse" "Daumier" Orsay
+Gustave Courbet|A Burial at Ornans|1849-1850|Musee d'Orsay|"Burial at Ornans" "Courbet"
+Gustave Courbet|The Artist's Studio|1855|Musee d'Orsay|"Artist's Studio" OR "Painter's Studio" "Courbet"
+Gustave Courbet|The Meeting|1854|Musee Fabre|"Bonjour Monsieur Courbet" OR "The Meeting" "Courbet" Fabre
+Gustave Courbet|The Wave|1869-1870|Alte Nationalgalerie|"The Wave" OR "La Vague" "Courbet" Berlin
+Gustave Courbet|Young Ladies on the Banks of the Seine|1857|Petit Palais|"Young Ladies on the Banks of the Seine" OR "Demoiselles des bords de la Seine" "Courbet"
+Gustave Courbet|The Wounded Man|1844-1854|Musee d'Orsay|"Wounded Man" OR "L'Homme blesse" "Courbet"
+Gustave Courbet|The Trellis|1862|Toledo Museum of Art|"Courbet" "Trellis" Toledo
+Jean-Leon Gerome|Pollice Verso|1872|Phoenix Art Museum|"Pollice Verso" "Gerome" OR "Gérôme"
+Jean-Leon Gerome|The Snake Charmer|c. 1879|Clark Art Institute|"Snake Charmer" "Gerome" OR "Gérôme" Clark
+Jean-Leon Gerome|Duel After a Masquerade Ball|1857|Walters Art Museum|"Duel After" "Masquerade" "Gerome" OR "Gérôme" Walters
+Jean-Leon Gerome|The Slave Market|c. 1866|Clark Art Institute|"Slave Market" "Gerome" OR "Gérôme" Clark
+William-Adolphe Bouguereau|The Birth of Venus|1879|Musee d'Orsay|"Birth of Venus" "Bouguereau"
+William-Adolphe Bouguereau|Nymphs and Satyr|1873|Clark Art Institute|"Nymphs and Satyr" "Bouguereau"
+William-Adolphe Bouguereau|Dante and Virgil|1850|Musee d'Orsay|"Dante and Virgil" "Bouguereau"
+Alexandre Cabanel|The Birth of Venus|1863|Musee d'Orsay|"Birth of Venus" "Cabanel" Orsay
+Alexandre Cabanel|Fallen Angel|1847|Musee Fabre|"Fallen Angel" OR "Ange dechu" "Cabanel"
+Gustave Moreau|Jupiter and Semele|1895|Musee Gustave Moreau|"Jupiter and Semele" "Moreau"
+Gustave Moreau|The Apparition|1876|Musee d'Orsay|"Apparition" "Moreau" Orsay
+Gustave Moreau|Orpheus|1865|Musee d'Orsay|"Orpheus" OR "Orphee" "Moreau" Orsay
+Pierre Puvis de Chavannes|The Poor Fisherman|1881|Musee d'Orsay|"Poor Fisherman" "Puvis de Chavannes"
+Pierre Puvis de Chavannes|Young Girls by the Seaside|1879|Musee d'Orsay|"Young Girls by the Seaside" OR "Jeunes filles au bord de la mer" "Puvis"
+Henri Fantin-Latour|A Studio at Les Batignolles|1870|Musee d'Orsay|"Studio at Les Batignolles" OR "Atelier aux Batignolles" "Fantin-Latour"
+Henri Fantin-Latour|Homage to Delacroix|1864|Musee d'Orsay|"Homage to Delacroix" OR "Hommage a Delacroix" "Fantin-Latour"
+Henri Fantin-Latour|Still Life with Flowers and Fruit|1866|Toledo Museum of Art|"Fantin-Latour" "Flowers and Fruit" 1866 Toledo
+Henri Fantin-Latour|By the Table|1872|Musee d'Orsay|"Fantin-Latour" "Coin de table" OR "By the Table" Orsay
+James Tissot|The Ball on Shipboard|c. 1874|Tate|"Ball on Shipboard" "Tissot"
+James Tissot|October|1877|Montreal Museum of Fine Arts|"Tissot" "October" Montreal
+Jean Beraud|Paris Kiosk|c. 1880-1884|Walters Art Museum|"Beraud" OR "Béraud" "Kiosk" Walters
+Edouard Manet|The Fifer|1866|Musee d'Orsay|"The Fifer" OR "Le Fifre" "Manet"
+Edouard Manet|Music in the Tuileries|1862|National Gallery, London|"Music in the Tuileries" "Manet"
+Edouard Manet|The Balcony|1868-1869|Musee d'Orsay|"The Balcony" OR "Le Balcon" "Manet" Orsay
+Edouard Manet|Argenteuil|1874|Musee des Beaux-Arts de Tournai|"Manet" "Argenteuil" Tournai
+Edouard Manet|The Execution of Emperor Maximilian|1868-1869|Kunsthalle Mannheim|"Execution of Emperor Maximilian" "Manet" Mannheim
+Edouard Manet|Berthe Morisot with a Bouquet of Violets|1872|Musee d'Orsay|"Berthe Morisot with a Bouquet of Violets" "Manet"
+Edouard Manet|Luncheon in the Studio|1868|Neue Pinakothek|"Luncheon in the Studio" OR "Le Dejeuner dans l'atelier" "Manet"
+Edouard Manet|Lola de Valence|1862|Musee d'Orsay|"Lola de Valence" "Manet"
+Edouard Manet|Nana|1877|Hamburger Kunsthalle|"Nana" "Manet" Hamburg
+Edouard Manet|Portrait of Emile Zola|1868|Musee d'Orsay|"Emile Zola" OR "Émile Zola" "Manet" Orsay
+Claude Monet|Water Lilies|1906|Art Institute of Chicago|"Monet" "Water Lilies" 1906 "Art Institute of Chicago"
+Claude Monet|Water Lilies and Japanese Bridge|1899|Princeton University Art Museum|"Monet" "Japanese Bridge" 1899 Princeton
+Claude Monet|The Water Lily Pond|1899|National Gallery, London|"Monet" "Water-Lily Pond" OR "Water Lily Pond" "National Gallery" 1899
+Claude Monet|Poppies|1873|Musee d'Orsay|"Poppies" OR "Coquelicots" "Monet" Orsay
+Claude Monet|The Magpie|1868-1869|Musee d'Orsay|"The Magpie" OR "La Pie" "Monet"
+Claude Monet|Rouen Cathedral, Facade (Sunset)|1892-1894|Musee Marmottan Monet|"Monet" "Rouen Cathedral" Marmottan
+Claude Monet|Haystacks (Sunset)|1890-1891|Museum of Fine Arts, Boston|"Monet" "Grainstack" OR "Haystacks" Sunset Boston
+Claude Monet|Bathers at La Grenouillere|1869|National Gallery, London|"Monet" "Grenouillere" OR "Grenouillère" "National Gallery"
+Claude Monet|Women in the Garden|1866|Musee d'Orsay|"Women in the Garden" OR "Femmes au jardin" "Monet"
+Claude Monet|The Luncheon|1873|Musee d'Orsay|"Monet" "Luncheon" OR "Le Dejeuner" Orsay 1873
+Claude Monet|Boulevard des Capucines|1873-1874|Pushkin Museum|"Boulevard des Capucines" "Monet" Pushkin
+Claude Monet|Camille|1866|Kunsthalle Bremen|"Monet" "Camille" OR "Woman in a Green Dress" Bremen
+Claude Monet|The Beach at Trouville|1870|National Gallery, London|"Beach at Trouville" "Monet" "National Gallery"
+Claude Monet|The Houses of Parliament, Sunset|1904|Kunsthaus Zurich|"Monet" "Houses of Parliament" Zurich OR Zürich
+Claude Monet|San Giorgio Maggiore at Dusk|1908|National Museum Cardiff|"Monet" "San Giorgio Maggiore" Cardiff
+Claude Monet|The Artist's Garden at Giverny|1900|Musee d'Orsay|"Monet" "Artist's Garden at Giverny" OR "Le Jardin de l'artiste a Giverny" Orsay
+Claude Monet|Bordighera|1884|Art Institute of Chicago|"Monet" "Bordighera" Chicago
+Claude Monet|Cliff Walk at Pourville|1882|Art Institute of Chicago|"Cliff Walk at Pourville" "Monet"
+Claude Monet|Arrival of the Normandy Train, Gare Saint-Lazare|1877|Art Institute of Chicago|"Monet" "Normandy Train" Chicago
+Claude Monet|Snow at Argenteuil|1875|Museum of Fine Arts, Boston|"Monet" "Snow at Argenteuil" Boston
+Pierre-Auguste Renoir|Dance at Bougival|1883|Museum of Fine Arts, Boston|"Dance at Bougival" "Renoir"
+Pierre-Auguste Renoir|The Umbrellas|c. 1881-1886|National Gallery, London|"The Umbrellas" OR "Les Parapluies" "Renoir"
+Pierre-Auguste Renoir|Two Sisters (On the Terrace)|1881|Art Institute of Chicago|"Two Sisters" OR "On the Terrace" "Renoir" Chicago
+Pierre-Auguste Renoir|Dance in the City|1883|Musee d'Orsay|"Dance in the City" OR "Danse a la ville" "Renoir"
+Pierre-Auguste Renoir|Dance in the Country|1883|Musee d'Orsay|"Dance in the Country" OR "Danse a la campagne" "Renoir"
+Pierre-Auguste Renoir|La Loge|1874|Courtauld Gallery|"La Loge" OR "Theatre Box" "Renoir" Courtauld
+Pierre-Auguste Renoir|Young Girls at the Piano|1892|Musee d'Orsay|"Girls at the Piano" OR "Jeunes filles au piano" "Renoir" Orsay
+Pierre-Auguste Renoir|The Swing|1876|Musee d'Orsay|"The Swing" OR "La Balancoire" "Renoir"
+Pierre-Auguste Renoir|Portrait of Irene Cahen d'Anvers|1880|Foundation E.G. Buhrle|"Irene Cahen d'Anvers" OR "Irène Cahen d'Anvers" "Renoir"
+Pierre-Auguste Renoir|The Large Bathers|1884-1887|Philadelphia Museum of Art|"Large Bathers" "Renoir" Philadelphia
+Pierre-Auguste Renoir|Lise with a Parasol|1867|Museum Folkwang|"Lise with a Parasol" OR "Lise" "Renoir" Folkwang
+Pierre-Auguste Renoir|The Skiff|1875|National Gallery, London|"The Skiff" OR "La Yole" "Renoir" "National Gallery"
+Edgar Degas|L'Absinthe|1875-1876|Musee d'Orsay|"Absinthe" "Degas"
+Edgar Degas|The Star|c. 1878|Musee d'Orsay|"Degas" "L'Etoile" OR "The Star" OR "Dancer on Stage" Orsay
+Edgar Degas|The Bellelli Family|1858-1867|Musee d'Orsay|"Bellelli Family" "Degas"
+Edgar Degas|The Tub|1886|Musee d'Orsay|"The Tub" OR "Le Tub" "Degas" Orsay
+Edgar Degas|Women Ironing|c. 1884-1886|Musee d'Orsay|"Women Ironing" OR "Repasseuses" "Degas" Orsay
+Edgar Degas|A Cotton Office in New Orleans|1873|Musee des Beaux-Arts de Pau|"Cotton Office" "Degas"
+Edgar Degas|The Dance Foyer at the Opera|1872|Musee d'Orsay|"Degas" "Dance Foyer" OR "Foyer de la danse" Orsay 1872
+Edgar Degas|Race Horses before the Stands|c. 1866-1868|Musee d'Orsay|"Degas" "Race Horses" OR "Course de gentlemen" OR "before the Stands" Orsay
+Edgar Degas|The Millinery Shop|c. 1879-1886|Art Institute of Chicago|"Millinery Shop" "Degas"
+Edgar Degas|Woman Combing Her Hair|c. 1888-1890|Musee d'Orsay|"Degas" "Woman Combing Her Hair" OR "Femme se coiffant" Orsay
+Edgar Degas|Blue Dancers|c. 1899|Pushkin Museum|"Blue Dancers" "Degas" Pushkin
+Edgar Degas|Portrait of Mlle Fiocre in the Ballet La Source|1867-1868|Brooklyn Museum|"Fiocre" "Degas" Brooklyn
+Camille Pissarro|The Boulevard Montmartre at Night|1897|National Gallery, London|"Boulevard Montmartre at Night" "Pissarro"
+Camille Pissarro|Red Roofs|1877|Musee d'Orsay|"Red Roofs" OR "Les Toits rouges" "Pissarro"
+Camille Pissarro|The Hermitage at Pontoise|c. 1867|Guggenheim Museum|"Hermitage at Pontoise" "Pissarro" Guggenheim
+Camille Pissarro|Avenue de l'Opera, Morning Sunshine|1898|Musee des Beaux-Arts de Reims|"Avenue de l'Opera" "Pissarro" Reims
+Camille Pissarro|Hoarfrost|1873|Musee d'Orsay|"Hoarfrost" OR "Gelee blanche" "Pissarro" Orsay
+Camille Pissarro|Boulevard Montmartre, Spring|1897|Israel Museum|"Boulevard Montmartre" "Pissarro" Spring Israel
+Alfred Sisley|Flood at Port-Marly|1876|Musee d'Orsay|"Flood at Port-Marly" OR "Inondation a Port-Marly" "Sisley"
+Alfred Sisley|Snow at Louveciennes|1878|Musee d'Orsay|"Snow at Louveciennes" "Sisley" Orsay
+Alfred Sisley|The Lane of Poplars at Moret|1888|Musee d'Orsay|"Sisley" "Poplars" Moret Orsay
+Alfred Sisley|Lane near a Small Town|c. 1864|Kunsthalle Bremen|"Sisley" "Small Town" Bremen
+Alfred Sisley|Fog, Voisins|1874|Musee d'Orsay|"Sisley" "Fog" Voisins Orsay
+Berthe Morisot|Summer's Day|1879|National Gallery, London|"Summer's Day" "Morisot"
+Berthe Morisot|Woman at Her Toilette|1875-1880|Art Institute of Chicago|"Woman at Her Toilette" "Morisot"
+Berthe Morisot|Eugene Manet on the Isle of Wight|1875|Musee Marmottan Monet|"Eugene Manet" OR "Eugène Manet" "Isle of Wight" "Morisot"
+Berthe Morisot|Reading|1873|Cleveland Museum of Art|"Morisot" "Reading" Cleveland 1873
+Mary Cassatt|The Child's Bath|1893|Art Institute of Chicago|"Child's Bath" "Cassatt"
+Mary Cassatt|Tea|c. 1880|Museum of Fine Arts, Boston|"Cassatt" "Tea" OR "Five O'Clock Tea" Boston
+Mary Cassatt|In the Loge|1878|Museum of Fine Arts, Boston|"In the Loge" "Cassatt"
+Mary Cassatt|Summertime|1894|Terra Foundation for American Art|"Summertime" "Cassatt" Terra
+Mary Cassatt|Woman with a Pearl Necklace in a Loge|1879|Philadelphia Museum of Art|"Cassatt" "Pearl Necklace" Loge Philadelphia
+Frederic Bazille|Family Reunion|1867|Musee d'Orsay|"Family Reunion" OR "Reunion de famille" "Bazille"
+Frederic Bazille|Summer Scene|1869|Fogg Museum|"Summer Scene" "Bazille"
+Frederic Bazille|The Pink Dress|1864|Musee d'Orsay|"Pink Dress" OR "La Robe rose" "Bazille"
+Frederic Bazille|Bazille's Studio|1870|Musee d'Orsay|"Bazille's Studio" OR "L'Atelier de Bazille"
+Gustave Caillebotte|Paris Street; Rainy Day|1877|Art Institute of Chicago|"Paris Street" "Rainy Day" "Caillebotte"
+Gustave Caillebotte|The Floor Scrapers|1875|Musee d'Orsay|"Floor Scrapers" OR "Raboteurs de parquet" "Caillebotte"
+Gustave Caillebotte|Le Pont de l'Europe|1876|Musee du Petit Palais, Geneva|"Pont de l'Europe" "Caillebotte" Geneva
+Gustave Caillebotte|Young Man at His Window|1876|J. Paul Getty Museum|"Young Man at His Window" "Caillebotte"
+Gustave Caillebotte|Boating Party|c. 1877-1878|Musee d'Orsay|"Caillebotte" "Boating Party" OR "Partie de bateau" OR "Oarsman in a Top Hat"
+Gustave Caillebotte|Fruit Displayed on a Stand|c. 1881-1882|Museum of Fine Arts, Boston|"Caillebotte" "Fruit Displayed" Boston
+Gustave Caillebotte|Rooftops in the Snow|1878|Musee d'Orsay|"Caillebotte" "Rooftops in the Snow" OR "Toits sous la neige"
+Eva Gonzales|A Box at the Theatre des Italiens|c. 1874|Musee d'Orsay|"Gonzales" OR "Gonzalès" "Italiens" Orsay
+Paul Cezanne|Mont Sainte-Victoire|c. 1887|Courtauld Gallery|"Mont Sainte-Victoire" "Cezanne" OR "Cézanne" Courtauld
+Paul Cezanne|Mont Sainte-Victoire|1904-1906|Philadelphia Museum of Art|"Mont Sainte-Victoire" "Cezanne" OR "Cézanne" Philadelphia 1906
+Paul Cezanne|The Large Bathers|1898-1905|Philadelphia Museum of Art|"Large Bathers" "Cezanne" OR "Cézanne" Philadelphia
+Paul Cezanne|Still Life with Apples|1895-1898|Museum of Modern Art|"Still Life with Apples" "Cezanne" OR "Cézanne" MoMA
+Paul Cezanne|The Basket of Apples|c. 1893|Art Institute of Chicago|"Basket of Apples" "Cezanne" OR "Cézanne"
+Paul Cezanne|Still Life with Fruit Dish|1879-1880|Museum of Modern Art|"Cezanne" OR "Cézanne" "Fruit Dish" MoMA
+Paul Cezanne|The House of the Hanged Man|1873|Musee d'Orsay|"House of the Hanged Man" OR "Maison du pendu" "Cezanne" OR "Cézanne"
+Paul Cezanne|Woman with a Coffeepot|c. 1895|Musee d'Orsay|"Woman with a Coffeepot" OR "Femme a la cafetiere" "Cezanne" OR "Cézanne"
+Paul Cezanne|Still Life with Curtain|1895|Hermitage|"Still Life with Curtain" OR "Drapery" "Cezanne" OR "Cézanne" Hermitage
+Paul Cezanne|Bathers|1890-1892|Musee d'Orsay|"Cezanne" OR "Cézanne" "Baigneurs" Orsay 1890
+Paul Cezanne|Apples and Oranges|c. 1899|Musee d'Orsay|"Apples and Oranges" OR "Pommes et oranges" "Cezanne" OR "Cézanne"
+Paul Cezanne|The Bay of Marseilles, Seen from L'Estaque|c. 1885|Art Institute of Chicago|"Cezanne" OR "Cézanne" "Estaque" Chicago
+Paul Cezanne|Self-Portrait|c. 1875|Musee d'Orsay|"Cezanne" OR "Cézanne" "Self-portrait" Orsay 1875
+Paul Gauguin|Where Do We Come From? What Are We? Where Are We Going?|1897-1898|Museum of Fine Arts, Boston|"Where Do We Come From" "Gauguin"
+Paul Gauguin|Vision After the Sermon|1888|National Galleries of Scotland|"Vision After the Sermon" "Gauguin"
+Paul Gauguin|The Yellow Christ|1889|Buffalo AKG Art Museum|"Yellow Christ" "Gauguin"
+Paul Gauguin|Spirit of the Dead Watching|1892|Buffalo AKG Art Museum|"Spirit of the Dead Watching" OR "Manao tupapau" "Gauguin"
+Paul Gauguin|Arearea|1892|Musee d'Orsay|"Arearea" "Gauguin"
+Paul Gauguin|Nevermore|1897|Courtauld Gallery|"Nevermore" "Gauguin"
+Paul Gauguin|Te aa no areois|1892|Museum of Modern Art|"Te aa no areois" OR "Seed of the Areoi" "Gauguin"
+Paul Gauguin|Christ in the Garden of Olives|1889|Norton Museum of Art|"Gauguin" "Garden of Olives" Norton
+Paul Gauguin|The Meal|1891|Musee d'Orsay|"Gauguin" "Le Repas" OR "The Meal" Bananas Orsay
+Paul Gauguin|Portrait of the Artist with the Yellow Christ|1890-1891|Musee d'Orsay|"Gauguin" "Yellow Christ" self-portrait Orsay
+Paul Gauguin|Riders on the Beach|1902|Museum Folkwang|"Riders on the Beach" "Gauguin" Folkwang
+Georges Seurat|A Sunday Afternoon on the Island of La Grande Jatte|1884-1886|Art Institute of Chicago|"Grande Jatte" "Seurat"
+Georges Seurat|The Circus|1891|Musee d'Orsay|"The Circus" OR "Le Cirque" "Seurat"
+Georges Seurat|Models|1886-1888|Barnes Foundation|"Models" OR "Poseuses" "Seurat" Barnes
+Georges Seurat|Le Chahut|1889-1890|Kroller-Muller Museum|"Chahut" "Seurat"
+Georges Seurat|The Channel of Gravelines, Petit Fort Philippe|1890|Indianapolis Museum of Art|"Gravelines" "Seurat" Indianapolis
+Georges Seurat|Port-en-Bessin|1888|Minneapolis Institute of Art|"Port-en-Bessin" "Seurat" Minneapolis
+Georges Seurat|The Seine at La Grande Jatte|1888|Royal Museums of Fine Arts of Belgium|"Seurat" "Seine at La Grande Jatte" Brussels
+Georges Seurat|The Eiffel Tower|1889|Fine Arts Museums of San Francisco|"Eiffel Tower" "Seurat"
+Georges Seurat|Young Woman Powdering Herself|1889-1890|Courtauld Gallery|"Young Woman Powdering Herself" "Seurat"
+Georges Seurat|Bridge at Courbevoie|1886-1887|Courtauld Gallery|"Bridge at Courbevoie" "Seurat"
+Paul Signac|The Port of Saint-Tropez|1901|National Museum of Western Art|"Signac" "Saint-Tropez" Tokyo 1901
+Paul Signac|Women at the Well|1892|Musee d'Orsay|"Women at the Well" OR "Femmes au puits" "Signac"
+Paul Signac|The Papal Palace, Avignon|1900|Musee d'Orsay|"Papal Palace" "Signac" Orsay
+Paul Signac|Portrait of Felix Feneon|1890|Museum of Modern Art|"Felix Feneon" OR "Félix Fénéon" "Signac"
+Paul Signac|The Red Buoy|1895|Musee d'Orsay|"Red Buoy" OR "La Bouee rouge" "Signac"
+Paul Signac|Breakfast|1886-1887|Kroller-Muller Museum|"Signac" "Breakfast" OR "The Dining Room" Kroller
+Henri-Edmond Cross|The Evening Air|c. 1893|Musee d'Orsay|"Evening Air" OR "L'Air du soir" "Cross"
+Henri-Edmond Cross|The Golden Isles|1891-1892|Musee d'Orsay|"Golden Isles" OR "Iles d'Or" "Cross"
+Theo van Rysselberghe|The Reading|1903|Museum of Fine Arts, Ghent|"Rysselberghe" "The Reading" OR "La Lecture" Ghent
+Maximilien Luce|The Quai Saint-Michel and Notre-Dame|1901|Musee d'Orsay|"Luce" "Quai Saint-Michel" Orsay
+Henri de Toulouse-Lautrec|In Bed|1892|Musee d'Orsay|"In Bed" OR "Au lit" "Toulouse-Lautrec" Orsay
+Henri de Toulouse-Lautrec|At the Moulin Rouge, The Dance|1890|Philadelphia Museum of Art|"Moulin Rouge" "Dance" "Toulouse-Lautrec" Philadelphia
+Henri de Toulouse-Lautrec|Jane Avril Dancing|c. 1892|Musee d'Orsay|"Jane Avril Dancing" "Toulouse-Lautrec"
+Henri de Toulouse-Lautrec|The Clowness Cha-U-Kao|1895|Musee d'Orsay|"Cha-U-Kao" "Toulouse-Lautrec"
+Henri de Toulouse-Lautrec|Rousse (La Toilette)|1889|Musee d'Orsay|"La Toilette" "Toulouse-Lautrec" Orsay 1889
+Henri de Toulouse-Lautrec|Woman with a Black Boa|1892|Musee d'Orsay|"Black Boa" "Toulouse-Lautrec"
+Henri de Toulouse-Lautrec|Alone|1896|Musee d'Orsay|"Toulouse-Lautrec" "Seule" OR "Alone" Orsay 1896
+Odilon Redon|The Cyclops|c. 1914|Kroller-Muller Museum|"Cyclops" "Redon"
+Odilon Redon|Ophelia Among the Flowers|c. 1905-1908|National Gallery, London|"Ophelia" "Redon" "National Gallery"
+Odilon Redon|Closed Eyes|1890|Musee d'Orsay|"Closed Eyes" OR "Les Yeux clos" "Redon"
+Odilon Redon|The Buddha|c. 1905|Musee d'Orsay|"Buddha" "Redon" Orsay
+Henri Rousseau|The Dream|1910|Museum of Modern Art|"The Dream" "Rousseau" MoMA
+Henri Rousseau|The Sleeping Gypsy|1897|Museum of Modern Art|"Sleeping Gypsy" "Rousseau"
+Henri Rousseau|Tiger in a Tropical Storm (Surprised!)|1891|National Gallery, London|"Surprised" OR "Tiger in a Tropical Storm" "Rousseau"
+Henri Rousseau|The Snake Charmer|1907|Musee d'Orsay|"Snake Charmer" OR "Charmeuse de serpents" "Rousseau"
+Henri Rousseau|The Hungry Lion Throws Itself on the Antelope|1905|Fondation Beyeler|"Hungry Lion" "Rousseau"
+Henri Rousseau|War|1894|Musee d'Orsay|"Rousseau" "War" OR "La Guerre" Orsay 1894
+Henri Rousseau|Myself: Portrait-Landscape|1890|National Gallery in Prague|"Rousseau" "Portrait-Landscape" OR "Myself" Prague
+Henri Rousseau|The Football Players|1908|Guggenheim Museum|"Football Players" "Rousseau"
+Henri Rousseau|Exotic Landscape|1910|Norton Simon Museum|"Rousseau" "Exotic Landscape" Norton Simon 1910
+Pierre Bonnard|The Dining Room in the Country|1913|Minneapolis Institute of Art|"Dining Room in the Country" "Bonnard"
+Pierre Bonnard|Nude in the Bath|1936|Musee d'Art Moderne de Paris|"Bonnard" "Nude in the Bath" OR "Nu dans le bain" 1936
+Pierre Bonnard|Woman with a Dog|1891|Clark Art Institute|"Bonnard" "Woman with a Dog" Clark
+Pierre Bonnard|Dining Room on the Garden|1934-1935|Guggenheim Museum|"Bonnard" "Dining Room on the Garden" Guggenheim
+Pierre Bonnard|The Checkered Blouse|1892|Musee d'Orsay|"Bonnard" "Checkered Blouse" OR "Corsage a carreaux" Orsay
+Edouard Vuillard|Public Gardens|1894|Musee d'Orsay|"Vuillard" "Public Gardens" OR "Jardins publics" Orsay
+Edouard Vuillard|Misia at the Piano|1895-1896|Staatliche Kunsthalle Karlsruhe|"Vuillard" "Misia" piano Karlsruhe
+Edouard Vuillard|Interior, Mother and Sister of the Artist|1893|Museum of Modern Art|"Vuillard" "Mother and Sister of the Artist"
+Edouard Vuillard|The Reader|1896|Musee du Petit Palais|"Vuillard" "The Reader" OR "La Lecture" Petit Palais
+Maurice Denis|Homage to Cezanne|1900|Musee d'Orsay|"Homage to Cezanne" OR "Hommage a Cezanne" "Denis"
+Maurice Denis|The Muses|1893|Musee d'Orsay|"The Muses" OR "Les Muses" "Denis" Orsay
+Maurice Denis|April|1892|Kroller-Muller Museum|"Denis" "April" OR "Avril" Kroller
+Felix Vallotton|The Ball|1899|Musee d'Orsay|"The Ball" OR "Le Ballon" "Vallotton"
+Felix Vallotton|Moonlight|1895|Musee d'Orsay|"Vallotton" "Moonlight" OR "Clair de lune" Orsay
+Felix Vallotton|The Five Painters|1902-1903|Kunstmuseum Winterthur|"Vallotton" "Five Painters" Winterthur
+Felix Vallotton|Dinner by Lamplight|1899|Musee d'Orsay|"Vallotton" "Dinner" "Lamplight" OR "Le Diner, effet de lampe"
+Suzanne Valadon|The Blue Room|1923|Centre Pompidou|"Blue Room" OR "La Chambre bleue" "Valadon"
+Suzanne Valadon|Adam and Eve|1909|Centre Pompidou|"Adam and Eve" "Valadon"
+Maurice Utrillo|La Place du Tertre|c. 1910|Tate|"Utrillo" "Place du Tertre" Tate
+Fernand Leger|The City|1919|Philadelphia Museum of Art|"The City" "Leger" OR "Léger" Philadelphia 1919
+Fernand Leger|Three Women|1921-1922|Museum of Modern Art|"Three Women" OR "Le Grand Dejeuner" "Leger" OR "Léger"
+Francis Picabia|Udnie|1913|Centre Pompidou|"Udnie" "Picabia"
+Robert Delaunay|Simultaneous Windows on the City|1912|Hamburger Kunsthalle|"Simultaneous Windows" "Delaunay" Hamburg
+Robert Delaunay|Red Eiffel Tower|1911-1912|Guggenheim Museum|"Red Eiffel Tower" "Delaunay"
+Robert Delaunay|Champs de Mars: The Red Tower|1911-1923|Art Institute of Chicago|"Champs de Mars" "Delaunay" Chicago
+Robert Delaunay|The City of Paris|1910-1912|Centre Pompidou|"City of Paris" OR "La Ville de Paris" "Delaunay"
+Juan Gris|Portrait of Pablo Picasso|1912|Art Institute of Chicago|"Portrait of Pablo Picasso" "Gris"
+Juan Gris|The Sunblind|1914|Tate|"Gris" "Sunblind" Tate
+Juan Gris|Guitar and Glasses|1914|Guggenheim Museum|"Gris" "Guitar and Glasses" Guggenheim
+Henri Matisse|Dance (I)|1909|Museum of Modern Art|"Matisse" "Dance" 1909 MoMA
+Henri Matisse|Dance|1910|Hermitage|"Matisse" "Dance" 1910 Hermitage
+Henri Matisse|Music|1910|Hermitage|"Matisse" "Music" 1910 Hermitage
+Henri Matisse|The Red Room (Harmony in Red)|1908|Hermitage|"Matisse" "Harmony in Red" OR "Red Room" Hermitage
+Henri Matisse|Woman with a Hat|1905|San Francisco Museum of Modern Art|"Woman with a Hat" "Matisse"
+Henri Matisse|The Joy of Life|1905-1906|Barnes Foundation|"Joy of Life" OR "Bonheur de vivre" "Matisse"
+Henri Matisse|Portrait of Madame Matisse (The Green Line)|1905|Statens Museum for Kunst|"Green Line" OR "Green Stripe" "Matisse"
+Henri Matisse|Goldfish|1912|Pushkin Museum|"Goldfish" "Matisse" Pushkin
+Henri Matisse|The Red Studio|1911|Museum of Modern Art|"Red Studio" "Matisse"
+Henri Matisse|Luxe, Calme et Volupte|1904|Musee d'Orsay|"Luxe, Calme et Volupte" OR "Luxe calme et volupté" "Matisse"
+Henri Matisse|Blue Nude (Souvenir de Biskra)|1907|Baltimore Museum of Art|"Blue Nude" "Matisse" Baltimore 1907
+Henri Matisse|The Conversation|1908-1912|Hermitage|"The Conversation" "Matisse" Hermitage
+Amedeo Modigliani|Jeanne Hebuterne in a Yellow Sweater|1918-1919|Guggenheim Museum|"Modigliani" "Jeanne Hebuterne" OR "Jeanne Hébuterne" Yellow Sweater
+Amedeo Modigliani|Portrait of Paul Guillaume|1916|Musee de l'Orangerie|"Modigliani" "Paul Guillaume" Orangerie
+Amedeo Modigliani|Woman with a Fan|1919|Musee d'Art Moderne de Paris|"Modigliani" "Woman with a Fan" OR "Lunia Czechowska"
+Amedeo Modigliani|Portrait of Dedie|1918|Centre Pompidou|"Modigliani" "Dedie" OR "Dédie" Pompidou
+Amedeo Modigliani|Jacques and Berthe Lipchitz|1916|Art Institute of Chicago|"Modigliani" "Lipchitz" Chicago
+Chaim Soutine|Carcass of Beef|c. 1925|Buffalo AKG Art Museum|"Carcass of Beef" "Soutine" Buffalo
+Chaim Soutine|The Pastry Cook|c. 1919|Musee de l'Orangerie|"Soutine" "Pastry Cook" OR "Le Patissier" Orangerie
+William Hogarth|Marriage A-la-Mode: The Marriage Settlement|c. 1743|National Gallery, London|"Marriage A-la-Mode" "Marriage Settlement" "Hogarth"
+William Hogarth|The Shrimp Girl|c. 1740-1745|National Gallery, London|"Shrimp Girl" "Hogarth"
+William Hogarth|The Painter and His Pug|1745|Tate|"Painter and His Pug" "Hogarth"
+Thomas Gainsborough|Mr and Mrs Andrews|c. 1750|National Gallery, London|"Mr and Mrs Andrews" "Gainsborough"
+Thomas Gainsborough|The Morning Walk|1785|National Gallery, London|"Morning Walk" "Gainsborough"
+Thomas Gainsborough|Mary, Countess Howe|c. 1764|Kenwood House|"Countess Howe" "Gainsborough"
+Thomas Gainsborough|The Painter's Daughters Chasing a Butterfly|c. 1756|National Gallery, London|"Daughters Chasing a Butterfly" "Gainsborough"
+Joshua Reynolds|Colonel Acland and Lord Sydney: The Archers|1769|Tate|"The Archers" "Reynolds" Tate
+Joshua Reynolds|Lady Cockburn and Her Three Eldest Sons|1773|National Gallery, London|"Lady Cockburn" "Reynolds"
+Joshua Reynolds|Mrs Siddons as the Tragic Muse|1784|Huntington Library|"Tragic Muse" "Reynolds" Huntington
+Joshua Reynolds|The Age of Innocence|c. 1788|Tate|"Age of Innocence" "Reynolds" Tate
+Joseph Wright of Derby|An Experiment on a Bird in the Air Pump|1768|National Gallery, London|"Air Pump" "Wright of Derby"
+Joseph Wright of Derby|A Philosopher Lecturing on the Orrery|c. 1766|Derby Museum and Art Gallery|"Orrery" "Wright of Derby"
+George Stubbs|Whistlejacket|c. 1762|National Gallery, London|"Whistlejacket" "Stubbs"
+George Stubbs|Mares and Foals in a River Landscape|c. 1763-1768|Tate|"Stubbs" "Mares and Foals" Tate
+Henry Fuseli|The Nightmare|1781|Detroit Institute of Arts|"The Nightmare" "Fuseli" Detroit
+William Blake|Newton|1795-1805|Tate|"Blake" "Newton" Tate colour print
+William Blake|The Ghost of a Flea|c. 1819-1820|Tate|"Ghost of a Flea" "Blake"
+William Blake|Nebuchadnezzar|1795-1805|Tate|"Nebuchadnezzar" "Blake" Tate
+William Blake|The Ancient of Days|1794|British Museum|"Ancient of Days" "Blake" "British Museum"
+Thomas Lawrence|Pinkie|1794|Huntington Library|"Pinkie" "Lawrence" Huntington
+Thomas Lawrence|Portrait of Pope Pius VII|1819|Royal Collection|"Pius VII" "Lawrence"
+Henry Raeburn|The Skating Minister|c. 1795|National Galleries of Scotland|"Skating Minister" OR "Reverend Robert Walker" "Raeburn"
+George Romney|Emma Hart as Circe|c. 1782|Tate|"Emma Hart" "Circe" "Romney"
+John Constable|Flatford Mill|1816-1817|Tate|"Flatford Mill" "Constable" Tate
+John Constable|Salisbury Cathedral from the Meadows|1831|Tate|"Salisbury Cathedral from the Meadows" "Constable"
+John Constable|Dedham Vale|1828|National Galleries of Scotland|"Dedham Vale" "Constable" 1828
+John Constable|The Cornfield|1826|National Gallery, London|"The Cornfield" "Constable"
+John Constable|The White Horse|1819|Frick Collection|"White Horse" "Constable" Frick
+John Constable|Stratford Mill|1820|National Gallery, London|"Stratford Mill" "Constable"
+John Constable|Hadleigh Castle|1829|Yale Center for British Art|"Hadleigh Castle" "Constable" Yale
+John Constable|Salisbury Cathedral from the Bishop's Grounds|1823|Victoria and Albert Museum|"Constable" "Bishop's Grounds"
+J. M. W. Turner|Snow Storm: Steam-Boat off a Harbour's Mouth|1842|Tate|"Snow Storm" "Steam-Boat" "Turner"
+J. M. W. Turner|The Slave Ship|1840|Museum of Fine Arts, Boston|"Slave Ship" "Turner"
+J. M. W. Turner|Snow Storm: Hannibal and his Army Crossing the Alps|1812|Tate|"Hannibal" "Turner" Tate
+J. M. W. Turner|Dido Building Carthage|1815|National Gallery, London|"Dido Building Carthage" "Turner"
+J. M. W. Turner|Ulysses Deriding Polyphemus|1829|National Gallery, London|"Ulysses Deriding Polyphemus" "Turner"
+J. M. W. Turner|The Burning of the Houses of Lords and Commons|1835|Philadelphia Museum of Art|"Burning of the Houses" "Turner" Philadelphia
+J. M. W. Turner|Norham Castle, Sunrise|c. 1845|Tate|"Norham Castle" "Turner"
+J. M. W. Turner|Peace - Burial at Sea|1842|Tate|"Burial at Sea" "Turner"
+J. M. W. Turner|Chichester Canal|c. 1828|Tate|"Chichester Canal" "Turner"
+J. M. W. Turner|The Blue Rigi, Sunrise|1842|Tate|"Blue Rigi" "Turner"
+J. M. W. Turner|Modern Rome - Campo Vaccino|1839|J. Paul Getty Museum|"Campo Vaccino" "Turner"
+J. M. W. Turner|Light and Colour (Goethe's Theory)|1843|Tate|"Light and Colour" "Goethe" "Turner"
+J. M. W. Turner|Calais Pier|1803|National Gallery, London|"Calais Pier" "Turner"
+Dante Gabriel Rossetti|Beata Beatrix|c. 1864-1870|Tate|"Beata Beatrix" "Rossetti"
+Dante Gabriel Rossetti|Proserpine|1874|Tate|"Proserpine" "Rossetti" Tate
+Dante Gabriel Rossetti|Lady Lilith|1866-1868|Delaware Art Museum|"Lady Lilith" "Rossetti"
+Dante Gabriel Rossetti|Bocca Baciata|1859|Museum of Fine Arts, Boston|"Bocca Baciata" "Rossetti"
+Dante Gabriel Rossetti|The Day Dream|1880|Victoria and Albert Museum|"Day Dream" "Rossetti"
+Dante Gabriel Rossetti|Ecce Ancilla Domini|1849-1850|Tate|"Ecce Ancilla Domini" "Rossetti"
+John Everett Millais|Ophelia|1851-1852|Tate|"Ophelia" "Millais"
+John Everett Millais|Christ in the House of His Parents|1849-1850|Tate|"Christ in the House of His Parents" "Millais"
+John Everett Millais|Mariana|1851|Tate|"Mariana" "Millais"
+John Everett Millais|The Blind Girl|1856|Birmingham Museum and Art Gallery|"Blind Girl" "Millais"
+John Everett Millais|Autumn Leaves|1856|Manchester Art Gallery|"Autumn Leaves" "Millais"
+John Everett Millais|The Boyhood of Raleigh|1870|Tate|"Boyhood of Raleigh" "Millais"
+William Holman Hunt|The Light of the World|1851-1853|Keble College|"Light of the World" "Holman Hunt" Keble
+William Holman Hunt|The Awakening Conscience|1853|Tate|"Awakening Conscience" "Holman Hunt"
+William Holman Hunt|The Scapegoat|1854-1856|Lady Lever Art Gallery|"Scapegoat" "Holman Hunt"
+William Holman Hunt|The Hireling Shepherd|1851|Manchester Art Gallery|"Hireling Shepherd" "Holman Hunt"
+William Holman Hunt|Our English Coasts (Strayed Sheep)|1852|Tate|"Strayed Sheep" OR "Our English Coasts" "Holman Hunt"
+Edward Burne-Jones|King Cophetua and the Beggar Maid|1884|Tate|"King Cophetua" "Burne-Jones"
+Edward Burne-Jones|The Golden Stairs|1880|Tate|"Golden Stairs" "Burne-Jones"
+Edward Burne-Jones|The Beguiling of Merlin|1872-1877|Lady Lever Art Gallery|"Beguiling of Merlin" "Burne-Jones"
+Edward Burne-Jones|Love Among the Ruins|1894|Wightwick Manor|"Love Among the Ruins" "Burne-Jones"
+Edward Burne-Jones|The Doom Fulfilled|1888|Staatsgalerie Stuttgart|"Doom Fulfilled" "Burne-Jones"
+Edward Burne-Jones|Laus Veneris|1873-1878|Laing Art Gallery|"Laus Veneris" "Burne-Jones"
+John William Waterhouse|The Lady of Shalott|1888|Tate|"Lady of Shalott" "Waterhouse" 1888
+John William Waterhouse|Hylas and the Nymphs|1896|Manchester Art Gallery|"Hylas and the Nymphs" "Waterhouse"
+John William Waterhouse|Echo and Narcissus|1903|Walker Art Gallery|"Echo and Narcissus" "Waterhouse"
+John William Waterhouse|A Mermaid|1900|Royal Academy of Arts|"A Mermaid" "Waterhouse" "Royal Academy"
+John William Waterhouse|The Magic Circle|1886|Tate|"Magic Circle" "Waterhouse"
+John William Waterhouse|Circe Offering the Cup to Ulysses|1891|Gallery Oldham|"Circe Offering the Cup" "Waterhouse"
+Frederic Leighton|Flaming June|1895|Museo de Arte de Ponce|"Flaming June" "Leighton"
+Frederic Leighton|The Fisherman and the Syren|c. 1856-1858|Bristol Museum and Art Gallery|"Fisherman and the Syren" "Leighton"
+Lawrence Alma-Tadema|A Favourite Custom|1909|Tate|"Favourite Custom" "Alma-Tadema"
+Lawrence Alma-Tadema|Spring|1894|J. Paul Getty Museum|"Alma-Tadema" "Spring" Getty 1894
+Lawrence Alma-Tadema|Unconscious Rivals|1893|Bristol Museum and Art Gallery|"Unconscious Rivals" "Alma-Tadema"
+James McNeill Whistler|Nocturne in Black and Gold - The Falling Rocket|1875|Detroit Institute of Arts|"Falling Rocket" "Whistler"
+James McNeill Whistler|Symphony in White, No. 2: The Little White Girl|1864|Tate|"Little White Girl" "Whistler"
+James McNeill Whistler|Nocturne: Blue and Silver - Chelsea|1871|Tate|"Nocturne" "Blue and Silver" Chelsea "Whistler" Tate
+James McNeill Whistler|Arrangement in Grey and Black, No. 2: Portrait of Thomas Carlyle|1872-1873|Glasgow Museums|"Thomas Carlyle" "Whistler"
+James McNeill Whistler|Nocturne: Blue and Gold - Old Battersea Bridge|c. 1872-1875|Tate|"Old Battersea Bridge" "Whistler"
+James McNeill Whistler|Harmony in Grey and Green: Miss Cicely Alexander|1872-1874|Tate|"Cicely Alexander" "Whistler"
+John Singer Sargent|Carnation, Lily, Lily, Rose|1885-1886|Tate|"Carnation, Lily, Lily, Rose" "Sargent"
+John Singer Sargent|The Daughters of Edward Darley Boit|1882|Museum of Fine Arts, Boston|"Daughters of Edward Darley Boit" "Sargent"
+John Singer Sargent|El Jaleo|1882|Isabella Stewart Gardner Museum|"El Jaleo" "Sargent"
+John Singer Sargent|Lady Agnew of Lochnaw|1892|National Galleries of Scotland|"Lady Agnew" "Sargent"
+John Singer Sargent|Dr. Pozzi at Home|1881|Hammer Museum|"Pozzi" "Sargent" Hammer
+John Singer Sargent|Gassed|1919|Imperial War Museum|"Gassed" "Sargent"
+John Singer Sargent|Fumee d'Ambre Gris|1880|Clark Art Institute|"Ambre Gris" "Sargent"
+John Singer Sargent|Portrait of Ellen Terry as Lady Macbeth|1889|Tate|"Ellen Terry" "Sargent"
+Gwen John|Self-Portrait|1902|Tate|"Gwen John" "Self-Portrait" 1902 Tate
+Gwen John|A Corner of the Artist's Room in Paris|1907-1909|Sheffield Museums|"Corner of the Artist's Room" "Gwen John"
+Caspar David Friedrich|The Monk by the Sea|1808-1810|Alte Nationalgalerie|"Monk by the Sea" "Friedrich"
+Caspar David Friedrich|The Abbey in the Oakwood|1809-1810|Alte Nationalgalerie|"Abbey in the Oakwood" OR "Abtei im Eichwald" "Friedrich"
+Caspar David Friedrich|Chalk Cliffs on Rugen|c. 1818|Kunst Museum Winterthur|"Chalk Cliffs" "Rugen" OR "Rügen" "Friedrich"
+Caspar David Friedrich|Moonrise over the Sea|1822|Alte Nationalgalerie|"Moonrise over the Sea" OR "Mondaufgang am Meer" "Friedrich"
+Caspar David Friedrich|The Stages of Life|c. 1835|Museum der bildenden Kunste Leipzig|"Stages of Life" OR "Lebensstufen" "Friedrich"
+Caspar David Friedrich|Two Men Contemplating the Moon|c. 1819-1820|Gemaldegalerie Neue Meister|"Two Men Contemplating the Moon" "Friedrich" Dresden
+Caspar David Friedrich|Woman at a Window|1822|Alte Nationalgalerie|"Woman at a Window" OR "Frau am Fenster" "Friedrich"
+Caspar David Friedrich|The Cross in the Mountains (Tetschen Altar)|1808|Gemaldegalerie Neue Meister|"Tetschen Altar" OR "Cross in the Mountains" "Friedrich"
+Caspar David Friedrich|Winter Landscape|1811|National Gallery, London|"Winter Landscape" "Friedrich" "National Gallery"
+Caspar David Friedrich|The Watzmann|1824-1825|Alte Nationalgalerie|"Watzmann" "Friedrich"
+Caspar David Friedrich|Morning in the Riesengebirge|1810-1811|Alte Nationalgalerie|"Riesengebirge" "Friedrich" Morning
+Caspar David Friedrich|The Large Enclosure|c. 1832|Gemaldegalerie Neue Meister|"Large Enclosure" OR "Das Grosse Gehege" "Friedrich"
+Caspar David Friedrich|Woman before the Rising Sun|c. 1818|Museum Folkwang|"Woman before the Rising Sun" OR "Frau vor der untergehenden Sonne" "Friedrich"
+Philipp Otto Runge|The Hulsenbeck Children|1805-1806|Hamburger Kunsthalle|"Hulsenbeck" OR "Hülsenbeck" "Runge"
+Philipp Otto Runge|Morning|1808|Hamburger Kunsthalle|"Runge" "Morning" OR "Der Morgen" Hamburg
+Carl Spitzweg|The Poor Poet|1839|Neue Pinakothek|"Poor Poet" OR "Der arme Poet" "Spitzweg"
+Carl Spitzweg|The Bookworm|c. 1850|Museum Georg Schafer|"Bookworm" OR "Bucherwurm" OR "Bücherwurm" "Spitzweg"
+Carl Spitzweg|The Butterfly Hunter|c. 1840|Museum Wiesbaden|"Butterfly Hunter" OR "Schmetterlingsfanger" "Spitzweg"
+Adolph Menzel|The Balcony Room|1845|Alte Nationalgalerie|"Balcony Room" OR "Balkonzimmer" "Menzel"
+Adolph Menzel|The Iron Rolling Mill|1872-1875|Alte Nationalgalerie|"Iron Rolling Mill" OR "Eisenwalzwerk" "Menzel"
+Adolph Menzel|The Flute Concert of Frederick the Great at Sanssouci|1850-1852|Alte Nationalgalerie|"Flute Concert" "Menzel"
+Adolph Menzel|Living Room with the Artist's Sister|1847|Neue Pinakothek|"Menzel" "Artist's Sister" OR "Wohnzimmer mit Menzels Schwester"
+Wilhelm Leibl|Three Women in Church|1878-1882|Hamburger Kunsthalle|"Three Women in Church" OR "Drei Frauen in der Kirche" "Leibl"
+Anselm Feuerbach|Iphigenie|1871|Staatsgalerie Stuttgart|"Iphigenie" "Feuerbach" Stuttgart
+Arnold Bocklin|Isle of the Dead|1880|Kunstmuseum Basel|"Isle of the Dead" OR "Toteninsel" "Bocklin" OR "Böcklin" Basel
+Arnold Bocklin|Isle of the Dead|1883|Alte Nationalgalerie|"Isle of the Dead" OR "Toteninsel" "Bocklin" OR "Böcklin" Berlin 1883
+Arnold Bocklin|Self-Portrait with Death Playing the Fiddle|1872|Alte Nationalgalerie|"Death Playing the Fiddle" OR "fiedelndem Tod" "Bocklin" OR "Böcklin"
+Arnold Bocklin|Villa by the Sea|1865|Schack Collection|"Villa by the Sea" OR "Villa am Meer" "Bocklin" OR "Böcklin" Schack
+Arnold Bocklin|The Plague|1898|Kunstmuseum Basel|"The Plague" OR "Die Pest" "Bocklin" OR "Böcklin"
+Hans Makart|The Entry of Charles V into Antwerp|1878|Hamburger Kunsthalle|"Charles V into Antwerp" "Makart"
+Ferdinand Georg Waldmuller|Early Spring in the Vienna Woods|1864|Belvedere|"Vienna Woods" OR "Wienerwald" "Waldmuller" OR "Waldmüller"
+Max Liebermann|The Flax Barn at Laren|1887|Alte Nationalgalerie|"Flax Barn" OR "Flachsscheuer" "Liebermann"
+Max Liebermann|Women Plucking Geese|1872|Alte Nationalgalerie|"Plucking Geese" OR "Gansrupferinnen" "Liebermann"
+Lovis Corinth|Self-Portrait with Skeleton|1896|Lenbachhaus|"Self-portrait with Skeleton" "Corinth"
+Max Slevogt|The Champagne Song (Francisco d'Andrade as Don Giovanni)|1902|Staatsgalerie Stuttgart|"Slevogt" "Andrade" OR "Champagne" Don Giovanni Stuttgart
+Franz von Stuck|The Sin|1893|Neue Pinakothek|"The Sin" OR "Die Sunde" OR "Die Sünde" "Stuck"
+Paula Modersohn-Becker|Self-Portrait on the Sixth Wedding Anniversary|1906|Museen Boettcherstrasse|"Sixth Wedding Anniversary" OR "sechsten Hochzeitstag" "Modersohn-Becker"
+Paula Modersohn-Becker|Reclining Mother and Child|1906|Museen Boettcherstrasse|"Reclining Mother and Child" OR "Liegende Mutter mit Kind" "Modersohn-Becker"
+Franz Marc|Blue Horse I|1911|Lenbachhaus|"Blue Horse I" OR "Blaues Pferd I" "Marc"
+Franz Marc|The Large Blue Horses|1911|Walker Art Center|"Large Blue Horses" "Marc"
+Franz Marc|Fate of the Animals|1913|Kunstmuseum Basel|"Fate of the Animals" OR "Tierschicksale" "Marc"
+Franz Marc|Yellow Cow|1911|Guggenheim Museum|"Yellow Cow" "Marc"
+Franz Marc|Tiger|1912|Lenbachhaus|"Franz Marc" "Tiger" Lenbachhaus
+Franz Marc|Deer in the Forest II|1914|Staatliche Kunsthalle Karlsruhe|"Marc" "Deer in the Forest" OR "Rehe im Walde" Karlsruhe
+Franz Marc|The Dream|1912|Thyssen-Bornemisza Museum|"Marc" "The Dream" OR "Der Traum" Thyssen
+Franz Marc|Little Blue Horse|1912|Saarlandmuseum|"Little Blue Horse" OR "Blaues Pferdchen" "Marc"
+Franz Marc|Red Deer II|1912|Pinakothek der Moderne|"Marc" "Red Deer" OR "Rote Rehe" Munich
+Franz Marc|Fighting Forms|1914|Pinakothek der Moderne|"Fighting Forms" OR "Kampfende Formen" "Marc"
+August Macke|Lady in a Green Jacket|1913|Museum Ludwig|"Lady in a Green Jacket" OR "Dame in gruner Jacke" "Macke"
+August Macke|Promenade|1913|Lenbachhaus|"Macke" "Promenade" Lenbachhaus 1913
+August Macke|Turkish Cafe|1914|Lenbachhaus|"Turkish Cafe" OR "Turkisches Cafe" OR "Türkisches Café" "Macke"
+August Macke|Hat Shop|1914|Museum Folkwang|"Hat Shop" OR "Hutladen" "Macke"
+August Macke|Garden on Lake Thun|1913|Kunstmuseum Bonn|"Macke" "Lake Thun" OR "Thunersee" garden
+August Macke|Four Girls|1912-1913|Kunstpalast|"Four Girls" OR "Vier Madchen" OR "Vier Mädchen" "Macke"
+Wassily Kandinsky|Composition VII|1913|Tretyakov Gallery|"Composition VII" "Kandinsky"
+Wassily Kandinsky|Composition VIII|1923|Guggenheim Museum|"Composition VIII" "Kandinsky"
+Wassily Kandinsky|Yellow-Red-Blue|1925|Centre Pompidou|"Yellow-Red-Blue" OR "Gelb-Rot-Blau" "Kandinsky"
+Wassily Kandinsky|Improvisation 28 (second version)|1912|Guggenheim Museum|"Improvisation 28" "Kandinsky"
+Wassily Kandinsky|Composition IV|1911|Kunstsammlung Nordrhein-Westfalen|"Composition IV" "Kandinsky"
+Wassily Kandinsky|On White II|1923|Centre Pompidou|"On White II" OR "Auf Weiss II" "Kandinsky"
+Wassily Kandinsky|Several Circles|1926|Guggenheim Museum|"Several Circles" "Kandinsky"
+Wassily Kandinsky|Composition X|1939|Kunstsammlung Nordrhein-Westfalen|"Composition X" "Kandinsky"
+Wassily Kandinsky|Picture with an Archer|1909|Museum of Modern Art|"Picture with an Archer" "Kandinsky"
+Paul Klee|Senecio|1922|Kunstmuseum Basel|"Senecio" "Klee"
+Paul Klee|Twittering Machine|1922|Museum of Modern Art|"Twittering Machine" "Klee"
+Paul Klee|Fish Magic|1925|Philadelphia Museum of Art|"Fish Magic" "Klee"
+Paul Klee|Ad Parnassum|1932|Kunstmuseum Bern|"Ad Parnassum" "Klee"
+Paul Klee|Red Balloon|1922|Guggenheim Museum|"Red Balloon" "Klee"
+Paul Klee|Cat and Bird|1928|Museum of Modern Art|"Cat and Bird" "Klee"
+Paul Klee|Highway and Byways|1929|Museum Ludwig|"Highway and Byways" OR "Hauptweg und Nebenwege" "Klee"
+Paul Klee|Insula dulcamara|1938|Zentrum Paul Klee|"Insula dulcamara" "Klee"
+Paul Klee|Death and Fire|1940|Zentrum Paul Klee|"Death and Fire" OR "Tod und Feuer" "Klee"
+Paul Klee|Angelus Novus|1920|Israel Museum|"Angelus Novus" "Klee"
+Paul Klee|Polyphony|1932|Kunstmuseum Basel|"Polyphony" OR "Polyphonie" "Klee" Basel
+Paul Klee|The Goldfish|1925|Hamburger Kunsthalle|"Goldfish" OR "Der Goldfisch" "Klee"
+Marianne von Werefkin|Self-Portrait I|c. 1910|Lenbachhaus|"Werefkin" "Self-Portrait" Lenbachhaus
+Marianne von Werefkin|The Red Tree|1910|Fondazione Marianne Werefkin|"Werefkin" "Red Tree" OR "Roter Baum"
+Ernst Ludwig Kirchner|Street, Berlin|1913|Museum of Modern Art|"Street, Berlin" OR "Strasse, Berlin" "Kirchner" MoMA
+Ernst Ludwig Kirchner|Street, Dresden|1908|Museum of Modern Art|"Street, Dresden" OR "Strasse, Dresden" "Kirchner"
+Ernst Ludwig Kirchner|Self-Portrait as a Soldier|1915|Allen Memorial Art Museum|"Self-Portrait as a Soldier" "Kirchner"
+Ernst Ludwig Kirchner|Potsdamer Platz|1914|Neue Nationalgalerie|"Potsdamer Platz" "Kirchner"
+Ernst Ludwig Kirchner|Marzella|1909-1910|Moderna Museet|"Marzella" "Kirchner"
+Ernst Ludwig Kirchner|Berlin Street Scene|1913|Neue Galerie|"Berlin Street Scene" OR "Berliner Strassenszene" "Kirchner"
+Ernst Ludwig Kirchner|Davos in Summer|1925|Kirchner Museum Davos|"Kirchner" "Davos in Summer" OR "Davos im Sommer"
+Gustav Klimt|Beech Grove I|1902|Gemaldegalerie Neue Meister|"Beech Grove" OR "Buchenwald" "Klimt" Dresden
+Gustav Klimt|Death and Life|1910-1915|Leopold Museum|"Death and Life" OR "Tod und Leben" "Klimt"
+Gustav Klimt|Portrait of Emilie Floge|1902|Wien Museum|"Emilie Floge" OR "Emilie Flöge" "Klimt"
+Gustav Klimt|Water Serpents I|1904-1907|Belvedere|"Water Serpents I" OR "Wasserschlangen I" "Klimt"
+Gustav Klimt|The Tree of Life|1905-1909|Museum of Applied Arts, Vienna|"Tree of Life" "Klimt" Stoclet
+Gustav Klimt|Hope II|1907-1908|Museum of Modern Art|"Hope II" OR "Hoffnung II" "Klimt"
+Gustav Klimt|The Three Ages of Woman|1905|Galleria Nazionale d'Arte Moderna|"Three Ages of Woman" "Klimt"
+Gustav Klimt|Portrait of Fritza Riedler|1906|Belvedere|"Fritza Riedler" "Klimt"
+Gustav Klimt|Pallas Athene|1898|Wien Museum|"Pallas Athene" "Klimt"
+Gustav Klimt|Farm Garden with Sunflowers|c. 1907|Belvedere|"Farm Garden with Sunflowers" OR "Bauerngarten mit Sonnenblumen" "Klimt"
+Gustav Klimt|The Virgin|1913|National Gallery in Prague|"The Virgin" OR "Die Jungfrau" "Klimt" Prague
+Gustav Klimt|Portrait of Sonja Knips|1898|Belvedere|"Sonja Knips" "Klimt"
+Gustav Klimt|Avenue in Schloss Kammer Park|1912|Belvedere|"Schloss Kammer" Avenue OR Allee "Klimt"
+Gustav Klimt|Attersee|1900|Leopold Museum|"Klimt" "Attersee" 1900 Leopold
+Gustav Klimt|Poppy Field|1907|Belvedere|"Poppy Field" OR "Mohnwiese" "Klimt"
+Gustav Klimt|Portrait of Hermine Gallia|1904|National Gallery, London|"Hermine Gallia" "Klimt"
+Gustav Klimt|Portrait of Johanna Staude|1917-1918|Belvedere|"Johanna Staude" "Klimt"
+Gustav Klimt|Portrait of Margaret Stonborough-Wittgenstein|1905|Neue Pinakothek|"Stonborough-Wittgenstein" "Klimt"
+Egon Schiele|Death and the Maiden|1915|Belvedere|"Death and the Maiden" OR "Tod und Madchen" OR "Tod und Mädchen" "Schiele"
+Egon Schiele|Four Trees|1917|Belvedere|"Four Trees" OR "Vier Baume" OR "Vier Bäume" "Schiele"
+Egon Schiele|Self-Portrait with Physalis|1912|Leopold Museum|"Physalis" "Schiele"
+Egon Schiele|Seated Woman with Bent Knee|1917|National Gallery in Prague|"Seated Woman with Bent Knee" "Schiele"
+Egon Schiele|The Embrace|1917|Belvedere|"The Embrace" OR "Umarmung" "Schiele" Belvedere
+Egon Schiele|Houses with Laundry (Suburb II)|1914|Leopold Museum|"Houses with Laundry" OR "Hauser mit bunter Wasche" "Schiele"
+Egon Schiele|Cardinal and Nun (Caress)|1912|Leopold Museum|"Cardinal and Nun" "Schiele"
+Egon Schiele|Portrait of Eduard Kosmack|1910|Belvedere|"Eduard Kosmack" "Schiele"
+Egon Schiele|Setting Sun|1913|Leopold Museum|"Setting Sun" OR "Versinkende Sonne" "Schiele"
+Egon Schiele|Mother with Two Children III|1915-1917|Belvedere|"Mother with Two Children" "Schiele"
+Egon Schiele|Portrait of Albert Paris von Gutersloh|1918|Minneapolis Institute of Art|"Gutersloh" OR "Gütersloh" "Schiele" Minneapolis
+Egon Schiele|Krumau Town Crescent I|1915|Israel Museum|"Krumau" "Schiele" Crescent OR "Hauserbogen"
+Richard Gerstl|Laughing Self-Portrait|1908|Belvedere|"Laughing Self-Portrait" OR "Selbstbildnis, lachend" "Gerstl"
+Richard Gerstl|The Schoenberg Family|1908|Museum Moderner Kunst|"Gerstl" "Schoenberg Family" OR "Familie Schonberg" OR "Familie Schönberg"
+Koloman Moser|Venus in the Grotto|c. 1914|Leopold Museum|"Koloman Moser" "Venus in the Grotto" OR "Venus in der Grotte"
+Koloman Moser|Mountain Slope at Semmering|1913|Belvedere|"Koloman Moser" "Semmering" Belvedere
+Ferdinand Hodler|Night|1889-1890|Kunstmuseum Bern|"Night" OR "Die Nacht" "Hodler" Bern
+Ferdinand Hodler|The Chosen One|1893-1894|Kunstmuseum Bern|"Chosen One" OR "Der Auserwahlte" OR "Der Auserwählte" "Hodler"
+Ferdinand Hodler|Lake Thun with Symmetric Reflection|1905|Musee d'art et d'histoire, Geneva|"Hodler" "Lake Thun" OR "Thunersee" Geneva 1905
+Ferdinand Hodler|The Woodcutter|1910|Musee d'Orsay|"Woodcutter" OR "Der Holzfaller" OR "Holzfäller" "Hodler" Orsay
+Ferdinand Hodler|Lake Geneva from Chexbres|1905|Kunsthaus Zurich|"Hodler" "Chexbres" Zurich
+Ferdinand Hodler|Eurhythmy|1895|Kunstmuseum Bern|"Eurhythmy" OR "Eurhythmie" "Hodler"
+Ferdinand Hodler|Day|1899-1900|Kunstmuseum Bern|"Hodler" "Der Tag" OR "The Day" Bern
+Albert Anker|The Village School of 1848|1896|Kunstmuseum Basel|"Anker" "Dorfschule" OR "Village School" 1896
+Fernand Khnopff|I Lock My Door Upon Myself|1891|Neue Pinakothek|"I Lock My Door Upon Myself" "Khnopff"
+Fernand Khnopff|The Caresses|1896|Royal Museums of Fine Arts of Belgium|"Caresses" OR "Caresses" "Khnopff" Brussels
+Fernand Khnopff|Memories|1889|Royal Museums of Fine Arts of Belgium|"Memories" OR "Souvenirs" "Khnopff" lawn tennis
+Fernand Khnopff|Portrait of Marguerite Khnopff|1887|King Baudouin Foundation|"Marguerite Khnopff"
+James Ensor|Christ's Entry Into Brussels in 1889|1888|J. Paul Getty Museum|"Christ's Entry into Brussels" "Ensor"
+James Ensor|The Intrigue|1890|Royal Museum of Fine Arts Antwerp|"The Intrigue" OR "L'Intrigue" "Ensor"
+James Ensor|Skeletons Warming Themselves|1889|Kimbell Art Museum|"Skeletons Warming Themselves" "Ensor"
+James Ensor|Self-Portrait with Masks|1899|Menard Art Museum|"Self-Portrait with Masks" "Ensor"
+James Ensor|The Oyster Eater|1882|Royal Museum of Fine Arts Antwerp|"Oyster Eater" "Ensor"
+James Ensor|Masks Confronting Death|1888|Museum of Modern Art|"Masks Confronting Death" "Ensor"
+Leon Spilliaert|Self-Portrait with Mirror|1908|Mu.ZEE|"Spilliaert" "Self-Portrait" mirror 1908
+Leon Spilliaert|The Bather|1910|Mu.ZEE|"Spilliaert" "Bather" OR "Baigneuse" 1910
+Leon Spilliaert|Dike at Night, Reflected Lights|1908|Musee d'Orsay|"Spilliaert" "Digue" OR "Dike" night Orsay
+Theo van Rysselberghe|Portrait of Alice Sethe|1888|Musee departemental Maurice Denis|"Alice Sethe" OR "Alice Sèthe" "Rysselberghe"
+Piet Mondrian|Broadway Boogie Woogie|1942-1943|Museum of Modern Art|"Broadway Boogie Woogie" "Mondrian"
+Piet Mondrian|Composition II in Red, Blue, and Yellow|1930|Kunsthaus Zurich|"Composition II in Red, Blue, and Yellow" "Mondrian"
+Piet Mondrian|Victory Boogie Woogie|1942-1944|Kunstmuseum Den Haag|"Victory Boogie Woogie" "Mondrian"
+Piet Mondrian|Gray Tree|1911|Kunstmuseum Den Haag|"Gray Tree" OR "Grey Tree" "Mondrian"
+Piet Mondrian|Evening; Red Tree|1908-1910|Kunstmuseum Den Haag|"Red Tree" "Mondrian" Evening
+Piet Mondrian|The Flowering Apple Tree|1912|Kunstmuseum Den Haag|"Flowering Apple Tree" "Mondrian"
+Piet Mondrian|Composition with Red, Yellow and Blue|1927|Stedelijk Museum|"Mondrian" "Composition with Red, Yellow and Blue" Stedelijk
+Piet Mondrian|Windmill in Sunlight|1908|Kunstmuseum Den Haag|"Windmill in Sunlight" OR "Molen bij zonlicht" "Mondrian"
+Piet Mondrian|Composition A|1920|Galleria Nazionale d'Arte Moderna|"Mondrian" "Composition A" 1920 Rome
+Piet Mondrian|Dune III|1909|Kunstmuseum Den Haag|"Mondrian" "Dune" 1909 Haag
+Piet Mondrian|Composition with Large Red Plane, Yellow, Black, Gray and Blue|1921|Kunstmuseum Den Haag|"Mondrian" "Large Red Plane" 1921
+Piet Mondrian|New York City I|1942|Centre Pompidou|"New York City I" "Mondrian"
+Piet Mondrian|Lozenge Composition with Yellow, Black, Blue, Red, and Gray|1921|Art Institute of Chicago|"Lozenge Composition" "Mondrian" Chicago
+Vilhelm Hammershoi|Interior in Strandgade, Sunlight on the Floor|1901|Statens Museum for Kunst|"Hammershoi" OR "Hammershøi" "Strandgade" "Sunlight on the Floor"
+Vilhelm Hammershoi|Dust Motes Dancing in the Sunbeams|1900|Ordrupgaard|"Dust Motes" "Hammershoi" OR "Hammershøi"
+Vilhelm Hammershoi|Interior with Young Man Reading|1898|Hirschsprung Collection|"Hammershoi" OR "Hammershøi" "Young Man Reading"
+Vilhelm Hammershoi|Interior, Strandgade 30|1908|Stadel Museum|"Hammershoi" OR "Hammershøi" "Strandgade 30" Stadel OR Städel
+Vilhelm Hammershoi|Five Portraits|1901-1902|Thielska Galleriet|"Five Portraits" "Hammershoi" OR "Hammershøi"
+Vilhelm Hammershoi|Sunshine in the Drawing Room III|1903|Nationalmuseum, Stockholm|"Hammershoi" OR "Hammershøi" "Drawing Room" Stockholm
+Vilhelm Hammershoi|The Buildings of the Asiatic Company|1902|Statens Museum for Kunst|"Asiatic Company" "Hammershoi" OR "Hammershøi"
+Vilhelm Hammershoi|Interior with Ida Playing the Piano|1910|National Museum of Western Art|"Hammershoi" OR "Hammershøi" "Ida" piano Tokyo
+Christen Kobke|View from Dosseringen near the Sortedam Lake|1838|Statens Museum for Kunst|"Dosseringen" "Kobke" OR "Købke"
+Christen Kobke|Frederiksborg Castle in the Evening Light|1835|Hirschsprung Collection|"Frederiksborg" "Kobke" OR "Købke" Evening
+Christen Kobke|Portrait of the Landscape Painter Frederik Sodring|1832|Hirschsprung Collection|"Sodring" OR "Sødring" "Kobke" OR "Købke"
+Christen Kobke|The North Gate of the Citadel|1834|Ny Carlsberg Glyptotek|"Kobke" OR "Købke" "North Gate" Citadel
+Christoffer Wilhelm Eckersberg|A View through Three Arches of the Third Storey of the Colosseum|1815-1816|Statens Museum for Kunst|"Eckersberg" "Three Arches" Colosseum
+Christoffer Wilhelm Eckersberg|Woman in Front of a Mirror|1841|Hirschsprung Collection|"Eckersberg" "Woman in Front of a Mirror" OR "Woman Standing in Front of a Mirror"
+Christoffer Wilhelm Eckersberg|The Nathanson Family|1818|Statens Museum for Kunst|"Nathanson Family" "Eckersberg"
+Peder Severin Kroyer|Summer Evening on Skagen's Southern Beach|1893|Skagens Museum|"Summer Evening on Skagen" "Kroyer" OR "Krøyer" 1893
+Peder Severin Kroyer|Hip, Hip, Hurrah!|1888|Gothenburg Museum of Art|"Hip, Hip, Hurrah" OR "Hip Hip Hurra" "Kroyer" OR "Krøyer"
+Peder Severin Kroyer|Summer Evening at Skagen Beach - The Artist and His Wife|1899|Hirschsprung Collection|"Kroyer" OR "Krøyer" "The Artist and His Wife" Skagen 1899
+Peder Severin Kroyer|Roses|1893|Skagens Museum|"Kroyer" OR "Krøyer" "Roses" Skagen 1893
+Peder Severin Kroyer|Boys Bathing at Skagen, Summer Evening|1899|Statens Museum for Kunst|"Kroyer" OR "Krøyer" "Boys Bathing" Skagen
+Anna Ancher|Sunlight in the Blue Room|1891|Skagens Museum|"Sunlight in the Blue Room" "Anna Ancher"
+Anna Ancher|Harvesters|1905|Skagens Museum|"Anna Ancher" "Harvesters" OR "Hostarbejdere" OR "Høstarbejdere"
+Anna Ancher|The Maid in the Kitchen|1883-1886|Hirschsprung Collection|"Anna Ancher" "Maid in the Kitchen" OR "Pigen i kokkenet" OR "Pigen i køkkenet"
+Anders Zorn|Midsummer Dance|1897|Nationalmuseum, Stockholm|"Midsummer Dance" OR "Midsommardans" "Zorn"
+Anders Zorn|Our Daily Bread|1886|Nationalmuseum, Stockholm|"Our Daily Bread" OR "Vart dagliga brod" OR "Vårt dagliga bröd" "Zorn"
+Anders Zorn|Self-Portrait in Red|1915|Zornmuseet|"Zorn" "Self-Portrait in Red" OR "Sjalvportratt i rott" OR "Självporträtt i rött"
+Carl Larsson|Midvinterblot|1915|Nationalmuseum, Stockholm|"Midvinterblot" "Larsson"
+Carl Larsson|Breakfast under the Big Birch|1896|Nationalmuseum, Stockholm|"Larsson" "Big Birch" OR "Frukost under stora bjorken" OR "björken"
+Carl Larsson|Crayfishing|1897|Nationalmuseum, Stockholm|"Larsson" "Crayfishing" OR "Kraftfangst" OR "Kräftfångst"
+Akseli Gallen-Kallela|Lake Keitele|1905|National Gallery, London|"Lake Keitele" "Gallen-Kallela" "National Gallery"
+Akseli Gallen-Kallela|The Defense of the Sampo|1896|Turku Art Museum|"Defense of the Sampo" OR "Defence of the Sampo" OR "Sammon puolustus" "Gallen-Kallela"
+Akseli Gallen-Kallela|Lemminkainen's Mother|1897|Ateneum|"Lemminkainen's Mother" OR "Lemminkäisen äiti" "Gallen-Kallela"
+Akseli Gallen-Kallela|Kullervo Cursing|1899|Ateneum|"Kullervo Cursing" OR "Kullervon kirous" "Gallen-Kallela"
+Akseli Gallen-Kallela|Aino Myth, Triptych|1891|Ateneum|"Aino" "Gallen-Kallela" triptych Ateneum
+Akseli Gallen-Kallela|Boy with a Crow|1884|Ateneum|"Boy with a Crow" OR "Poika ja varis" "Gallen-Kallela"
+Akseli Gallen-Kallela|Joukahainen's Revenge|1897|Turku Art Museum|"Joukahainen's Revenge" OR "Joukahaisen kosto" "Gallen-Kallela"
+Albert Edelfelt|Louis Pasteur|1885|Musee d'Orsay|"Louis Pasteur" "Edelfelt"
+Albert Edelfelt|Boys Playing on the Shore|1884|Ateneum|"Boys Playing on the Shore" OR "Leikkivia poikia rannalla" "Edelfelt"
+Albert Edelfelt|Women of Ruokolahti on the Church Hill|1887|Ateneum|"Ruokolahti" "Edelfelt"
+Albert Edelfelt|Queen Blanche|1877|Ateneum|"Queen Blanche" OR "Kuningatar Blanka" "Edelfelt"
+Hugo Simberg|The Wounded Angel|1903|Ateneum|"Wounded Angel" "Simberg"
+Hugo Simberg|The Garden of Death|1896|Ateneum|"Garden of Death" "Simberg"
+Helene Schjerfbeck|The Convalescent|1888|Ateneum|"Convalescent" "Schjerfbeck"
+Helene Schjerfbeck|Self-Portrait, Black Background|1915|Ateneum|"Schjerfbeck" "Self-Portrait" "Black Background"
+Helene Schjerfbeck|The Door|1884|Ateneum|"Schjerfbeck" "The Door" OR "Ovi" Ateneum
+Edvard Munch|The Sick Child|1885-1886|National Museum, Oslo|"Sick Child" "Munch" 1886 Oslo
+Edvard Munch|Vampire|1895|Munch Museum|"Vampire" "Munch" 1895 Munchmuseet
+Edvard Munch|The Dance of Life|1899-1900|National Museum, Oslo|"Dance of Life" "Munch"
+Edvard Munch|Girls on the Bridge|1901|National Museum, Oslo|"Girls on the Bridge" OR "Girls on the Pier" "Munch" 1901 Oslo
+Edvard Munch|Anxiety|1894|Munch Museum|"Anxiety" "Munch" 1894
+Edvard Munch|Evening on Karl Johan Street|1892|KODE Bergen|"Karl Johan" "Munch" Bergen
+Edvard Munch|Melancholy|1892|National Museum, Oslo|"Melancholy" "Munch" 1892 Oslo
+Edvard Munch|Puberty|1894-1895|National Museum, Oslo|"Puberty" "Munch" Oslo
+Edvard Munch|Death in the Sickroom|1893|National Museum, Oslo|"Death in the Sickroom" "Munch"
+Edvard Munch|Self-Portrait with Cigarette|1895|National Museum, Oslo|"Self-Portrait with Cigarette" "Munch"
+Edvard Munch|Starry Night|1893|J. Paul Getty Museum|"Starry Night" "Munch" Getty
+Edvard Munch|Ashes|1894|National Museum, Oslo|"Ashes" "Munch" 1894 Oslo
+Edvard Munch|Jealousy|1895|KODE Bergen|"Jealousy" "Munch" 1895 Bergen
+Edvard Munch|Summer Night's Dream (The Voice)|1893|Museum of Fine Arts, Boston|"The Voice" "Munch" Boston
+Edvard Munch|Moonlight|1895|National Museum, Oslo|"Moonlight" "Munch" 1895 Oslo
+Edvard Munch|The Scream|1910|Munch Museum|"The Scream" "Munch" 1910 tempera
+Edvard Munch|Self-Portrait Between the Clock and the Bed|1940-1943|Munch Museum|"Between the Clock and the Bed" "Munch"
+Edvard Munch|Workers on Their Way Home|1913-1914|Munch Museum|"Workers on Their Way Home" "Munch"
+Edvard Munch|The Yellow Log|1912|Munch Museum|"Yellow Log" "Munch"
+Edvard Munch|Train Smoke|1900|Munch Museum|"Train Smoke" "Munch"
+Edvard Munch|White Night|1900-1901|National Museum, Oslo|"White Night" "Munch" Oslo
+Edvard Munch|Winter Night|1900|Kunsthaus Zurich|"Munch" "Winter Night" Zurich OR Zürich
+Edvard Munch|Madonna|1894|Hamburger Kunsthalle|"Madonna" "Munch" Hamburg
+Edvard Munch|Four Girls in Asgardstrand|1903|Munch Museum|"Munch" "Asgardstrand" OR "Åsgårdstrand" girls
+Edvard Munch|Separation|1896|Munch Museum|"Separation" "Munch" 1896
+Edvard Munch|Red Virginia Creeper|1898-1900|Munch Museum|"Virginia Creeper" "Munch"
+Harald Sohlberg|Winter Night in the Mountains|1914|National Museum, Oslo|"Winter Night in the Mountains" OR "Vinternatt i Rondane" "Sohlberg"
+Harald Sohlberg|Fisherman's Cottage|1906|Art Institute of Chicago|"Fisherman's Cottage" "Sohlberg"
+Harald Sohlberg|Summer Night|1899|National Museum, Oslo|"Summer Night" OR "Sommernatt" "Sohlberg"
+Harald Sohlberg|Flower Meadow in the North|1905|National Museum, Oslo|"Flower Meadow" OR "Blomstereng" "Sohlberg"
+Harald Sohlberg|Street in Roros|1902|National Museum, Oslo|"Sohlberg" "Roros" OR "Røros"
+Nikolai Astrup|A Clear Night in June|1905-1907|Bergen Kunstmuseum|"Astrup" "Clear Night in June" OR "Klar juninatt"
+Johan Christian Dahl|View of Dresden by Moonlight|1839|Gemaldegalerie Neue Meister|"Dresden by Moonlight" "Dahl"
+Johan Christian Dahl|Birch Tree in a Storm|1849|KODE Bergen|"Birch Tree in a Storm" OR "Bjerk i storm" "Dahl"
+Johan Christian Dahl|View from Stalheim|1842|National Museum, Oslo|"Stalheim" "Dahl"
+Johan Christian Dahl|Shipwreck on the Coast of Norway|1832|National Museum, Oslo|"Shipwreck" "Dahl" Norway 1832
+Johan Christian Dahl|Eruption of Vesuvius|1826|Stadel Museum|"Vesuvius" "Dahl" Stadel OR Städel
+Alphonse Mucha|The Slav Epic: The Slavs in Their Original Homeland|1912|National Gallery in Prague|"Slav Epic" "Slavs in Their Original Homeland" "Mucha"
+Alphonse Mucha|The Slav Epic: The Celebration of Svantovit|1912|National Gallery in Prague|"Slav Epic" "Svantovit" "Mucha"
+Alphonse Mucha|The Slav Epic: Apotheosis of the Slavs|1926|National Gallery in Prague|"Slav Epic" "Apotheosis" "Mucha"
+Alphonse Mucha|The Slav Epic: After the Battle of Grunwald|1924|National Gallery in Prague|"Slav Epic" "Grunwald" "Mucha"
+Mihaly Munkacsy|The Last Day of a Condemned Man|1869|Hungarian National Gallery|"Condemned Man" "Munkacsy" OR "Munkácsy"
+Mihaly Munkacsy|Christ before Pilate|1881|Hungarian National Gallery|"Christ before Pilate" "Munkacsy" OR "Munkácsy"
+Mihaly Munkacsy|Dusty Road|1874|Hungarian National Gallery|"Dusty Road" OR "Poros ut" OR "Poros út" "Munkacsy" OR "Munkácsy"
+Jan Matejko|Battle of Grunwald|1878|National Museum, Warsaw|"Battle of Grunwald" "Matejko"
+Jan Matejko|Stanczyk|1862|National Museum, Warsaw|"Stanczyk" OR "Stańczyk" "Matejko"
+Jan Matejko|Prussian Homage|1882|National Museum, Krakow|"Prussian Homage" OR "Hold pruski" "Matejko"
+Jan Matejko|Rejtan|1866|Royal Castle, Warsaw|"Rejtan" "Matejko"
+Jan Matejko|Astronomer Copernicus, or Conversations with God|1873|Jagiellonian University Museum|"Copernicus" "Matejko" Conversations
+Jacek Malczewski|Melancholia|1890-1894|National Museum, Poznan|"Melancholia" "Malczewski"
+Jacek Malczewski|Vicious Circle|1895-1897|National Museum, Poznan|"Vicious Circle" OR "Bledne kolo" OR "Błędne koło" "Malczewski"
+Jacek Malczewski|Death|1902|National Museum, Warsaw|"Malczewski" "Death" OR "Smierc" OR "Śmierć" 1902 Warsaw
+Jacek Malczewski|Thanatos|1898-1899|National Museum, Warsaw|"Thanatos" "Malczewski"
