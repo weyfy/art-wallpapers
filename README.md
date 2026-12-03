@@ -54,7 +54,23 @@ also names its painting and its source in its own EXIF fields.
 
 ## Download
 
-The packs are on the [releases page](https://github.com/weyfy/art-wallpapers/releases).
+Every file is a plain zip of JPEGs and unpacks on its own to `pack-NN/`.
+
+| Pack | Files |
+|---|---|
+| pack-00 | [pack-00-1.zip](https://github.com/weyfy/art-wallpapers/releases/download/v1/pack-00-1.zip) |
+| pack-01 | [pack-01-1.zip](https://github.com/weyfy/art-wallpapers/releases/download/v1/pack-01-1.zip) |
+| pack-02 | [pack-02-1.zip](https://github.com/weyfy/art-wallpapers/releases/download/v1/pack-02-1.zip) |
+| pack-03 | [pack-03-1.zip](https://github.com/weyfy/art-wallpapers/releases/download/v1/pack-03-1.zip) |
+| pack-04 | [pack-04-1.zip](https://github.com/weyfy/art-wallpapers/releases/download/v1/pack-04-1.zip) |
+| pack-05 | [pack-05-1.zip](https://github.com/weyfy/art-wallpapers/releases/download/v1/pack-05-1.zip) |
+| pack-06 | [pack-06-1.zip](https://github.com/weyfy/art-wallpapers/releases/download/v1/pack-06-1.zip) |
+| pack-07 | [pack-07-1.zip](https://github.com/weyfy/art-wallpapers/releases/download/v1/pack-07-1.zip) |
+| pack-08 | [pack-08-1.zip](https://github.com/weyfy/art-wallpapers/releases/download/v1/pack-08-1.zip) |
+| pack-09 | [pack-09-1.zip](https://github.com/weyfy/art-wallpapers/releases/download/v1/pack-09-1.zip) |
+| pack-10 | [pack-10-1.zip](https://github.com/weyfy/art-wallpapers/releases/download/v1/pack-10-1.zip) |
+
+Checksums of the zips: [SHA256SUMS](https://github.com/weyfy/art-wallpapers/releases/download/v1/SHA256SUMS).
 
 ## Use them
 
